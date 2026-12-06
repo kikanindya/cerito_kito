@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Nunito', sans-serif;
+    background-color: #1e293b; /* Latar luar saat dibuka di layar desktop */
+  }
+}
+
+.font-game {
+  font-family: 'Fredoka', sans-serif;
+}
+
+/* Efek outline cokelat tebal untuk judul utama */
+.text-outline-lg {
+  text-shadow:
+    -2px -2px 0 #3e1a08,
+     2px -2px 0 #3e1a08,
+    -2px  2px 0 #3e1a08,
+     2px  2px 0 #3e1a08,
+     0px  4px 0 #3e1a08,
+     0px  6px 8px rgba(0, 0, 0, 0.35);
+}
+
+/* Efek outline cokelat tipis untuk tagline & logo */
+.text-outline-sm {
+  text-shadow:
+    -1.5px -1.5px 0 #3e1a08,
+     1.5px -1.5px 0 #3e1a08,
+    -1.5px  1.5px 0 #3e1a08,
+     1.5px  1.5px 0 #3e1a08,
+     0px    2.5px 0 #3e1a08;
+}
