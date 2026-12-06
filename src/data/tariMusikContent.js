@@ -66,6 +66,22 @@ export const tariMusikModules = {
       answerIndex: 0,
       explanation: 'Tepat! Sembilan penari putri dalam Tari Gending Sriwijaya melambangkan Batanghari Sembilan, yaitu sembilan aliran sungai besar yang mengaliri Sumatera Selatan.',
     },
+    references: [
+      {
+        title: 'Tari Gending Sriwijaya : Representasi Buddhisme di Bumi Sriwijaya Palembang',
+        author: 'Utami, S. A., Rasmida, R., & Martion, M.',
+        year: 2018,
+        type: 'Jurnal ilmiah',
+        url: 'https://doi.org/10.36982/jsdb.v3i2.485',
+      },
+      {
+        title: 'Buku Interaktif sebagai Media Komunikasi Pengenalan Tari Gending Sriwijaya untuk Anak Usia 6-12 Tahun di Kota Palembang',
+        author: 'Jurnal VisART',
+        year: 2025,
+        type: 'Jurnal ilmiah',
+        url: 'https://doi.org/10.61930/visart.v3i2.1267',
+      },
+    ],
   },
 
   'tari-tanggai': {
@@ -135,6 +151,22 @@ export const tariMusikModules = {
       answerIndex: 0,
       explanation: 'Benar! Tanggai dipasang pada 8 jari penari; kedua ibu jari dibiarkan bebas agar penari tetap mudah memegang dan menyerahkan tepak sirih.',
     },
+    references: [
+      {
+        title: 'Fungsi Tari Tanggai di Palembang',
+        author: 'Hera, T.',
+        year: 2020,
+        type: 'Jurnal ilmiah',
+        url: 'https://journal.unesa.ac.id/index.php/geter/article/download/7849/3673',
+      },
+      {
+        title: 'Upaya Melestarikan Tari Tanggai sebagai Budaya Tradisional Sumatera Selatan pada Generasi Milenial',
+        author: 'Putri, A., Yuniarsih, S., Irmawanti, J. P., Shofyan, H., Putri, E. A., & Zamhari, A.',
+        year: 2025,
+        type: 'Jurnal ilmiah',
+        url: 'https://jurnal.spada.ipts.ac.id/index.php/JIPDAS/article/download/2589/944/7103',
+      },
+    ],
   },
 
   'musik-burdah': {
@@ -204,6 +236,22 @@ export const tariMusikModules = {
       answerIndex: 0,
       explanation: 'Benar! Memanaskan kulit terbang mengurangi kelembapan sehingga kulit kambing mengencang dan menghasilkan suara tabuhan yang nyaring.',
     },
+    references: [
+      {
+        title: 'Teknik Vokal pada Kesenian Burdah',
+        author: 'Publikasi Ilmiah Kesenian Burdah',
+        year: 2021,
+        type: 'Jurnal ilmiah',
+        url: 'https://www.researchgate.net/publication/351833397_TEKNIK_VOKAL_PADA_KESENIAN_BURDAH',
+      },
+      {
+        title: 'Nilai-Nilai Seni Burdah Dapat Meningkatkan Spiritual Masyarakat',
+        author: 'Jurnal Darussalam',
+        year: 2024,
+        type: 'Jurnal ilmiah',
+        url: 'https://e-jurnal.unisda.ac.id/index.php/dar/article/download/6378/3003',
+      },
+    ],
   },
 
   'teater-dulmuluk': {
@@ -273,5 +321,21 @@ export const tariMusikModules = {
       answerIndex: 0,
       explanation: 'Tepat! "Beremas" adalah nyanyian dan tarian pembuka yang dibawakan seluruh pemain Dulmuluk sebelum masuk ke babak cerita.',
     },
+    references: [
+      {
+        title: 'Struktur Pertunjukan Teater Dulmuluk dalam Lakon Abdulmuluk Jauhari di Palembang',
+        author: 'Gelar: Jurnal Seni Budaya',
+        year: 2015,
+        type: 'Jurnal ilmiah',
+        url: 'https://jurnal.isi-ska.ac.id/index.php/gelar/article/view/1631',
+      },
+      {
+        title: 'Seni Pertunjukan Tradisional Dulmuluk: Revitalisasi dan Apresiasi Mahasiswa',
+        author: 'Nurhayati, Subadiyono, & Suhendi, D.',
+        year: 2015,
+        type: 'Jurnal ilmiah',
+        url: 'https://journal.uny.ac.id/index.php/litera/article/download/7200/pdf',
+      },
+    ],
   },
 };

@@ -4,6 +4,8 @@ import Materi from './pages/Materi';
 import DetailMateri from './pages/DetailMateri';
 import BacaMateri from './pages/BacaMateri';
 import Quiz from './pages/Quiz';
+import About from './pages/About';
+import Credits from './pages/Credits';
 import BottomNav from './components/BottomNav';
 
 const PlaceholderPage = ({ title }) => (
@@ -23,7 +25,8 @@ function App() {
         <Route path="/materi/:temaId" element={<DetailMateri />} />
         <Route path="/materi/:temaId/:modulId" element={<BacaMateri />} />
         <Route path="/quiz" element={<Quiz />} />
-        <Route path="/about" element={<PlaceholderPage title="About" />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/credits" element={<Credits />} />
         <Route path="/credits" element={<PlaceholderPage title="Credits" />} />
       </Routes>
     </BrowserRouter>

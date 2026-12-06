@@ -1,208 +1,339 @@
+
 export const ceritaRakyatModules = {
   'pulau-kemaro': {
     readTime: '12 Menit Baca',
     xp: 100,
-    subtitle: 'Legenda Cinta Abadi & Kesetiaan di Tengah Aliran Sungai Musi',
+    subtitle: 'Legenda Cinta Tan Bun An dan Siti Fatimah di Sungai Musi',
+
+    contentNote:
+      'Cerita ini merupakan adaptasi legenda yang berkembang dalam masyarakat Palembang. Kisah Tan Bun An, Siti Fatimah, dan tujuh guci merupakan tradisi cerita rakyat, bukan catatan sejarah yang telah dibuktikan. Versi cerita dapat berbeda menurut penuturan masyarakat.',
+
     chapters: [
       {
-        heading: 'Pertemuan Saudagar Tan Bun An & Putri Siti Fatimah',
+        heading: 'Pertemuan Tan Bun An dan Putri Siti Fatimah',
         content:
-          'Pada masa lampau, Kota Palembang merupakan bandar perdagangan ramai yang disinggahi kapal-kapal dari berbagai penjuru dunia. Suatu hari, seorang saudagar muda asal negeri Tiongkok bernama Tan Bun An berlabuh di Sungai Musi untuk berniaga.\n\nSaat menghadap penguasa Palembang untuk meminta izin berdagang, Tan Bun An terpikat oleh keanggunan dan kelembutan tutur kata putri raja Palembang yang bernama Siti Fatimah. Gayung bersambut, Siti Fatimah pun menaruh hati pada kejujuran dan kesantunan Tan Bun An. Keduanya lalu memohon restu kepada orang tua Siti Fatimah untuk menikah.',
+          'Menurut cerita rakyat yang berkembang di Palembang, dahulu Sungai Musi merupakan jalur perdagangan penting yang ramai dikunjungi saudagar dari berbagai daerah. Dikisahkan seorang saudagar muda asal Tiongkok bernama Tan Bun An datang ke Palembang untuk berdagang.\n\nDalam perjalanannya, Tan Bun An bertemu dengan seorang putri bernama Siti Fatimah. Keduanya saling tertarik karena kepribadian dan kebaikan masing-masing. Seiring berjalannya waktu, hubungan mereka semakin dekat hingga muncul keinginan untuk menikah.',
         highlight:
-          'Raja Palembang merestui pinangan tersebut dengan syarat pihak keluarga Tan Bun An mengirimkan hantaran harta kekayaan sebagai tanda kesungguhan.',
+          'Pertemuan Tan Bun An dan Siti Fatimah menjadi awal legenda yang menggambarkan hubungan cinta dalam keberagaman budaya Palembang.'
       },
       {
-        heading: 'Kiriman Tujuh Guci & Rahasia Sawi Asin',
+        heading: 'Tujuh Guci dan Kiriman dari Tiongkok',
         content:
-          'Tan Bun An segera mengirim utusan ke tanah kelahirannya di Tiongkok untuk mengabarkan rencana pernikahannya. Orang tua Tan Bun An menyambut gembira kabar itu dan mengirimkan sebuah kapal berisi tujuh buah guci besar.\n\nKarena perjalanan laut melintasi Laut Cina Selatan sangat rawan perompak dan bajak laut, orang tua Tan Bun An menyimpan batangan-batangan emas murni di dasar setiap guci, lalu menutup bagian atasnya dengan sayuran sawi asin untuk mengelabui pencuri.',
+          'Dalam legenda tersebut, keluarga Tan Bun An mengetahui rencana pernikahan putra mereka. Mereka kemudian mengirimkan sebuah kapal yang membawa tujuh guci sebagai hadiah untuk keluarga calon istrinya.\n\nGuci-guci tersebut dikisahkan berisi sayuran sawi asin pada bagian atas dan batangan emas yang disimpan di bagian bawahnya. Emas tersebut sengaja disembunyikan agar tidak menarik perhatian pencuri selama perjalanan.\n\nNamun, pesan mengenai keberadaan emas yang tersembunyi di dalam guci tidak tersampaikan dengan baik kepada Tan Bun An.',
         highlight:
-          'Sayangnya, pesan rahasia mengenai emas di bawah sawi asin tersebut tidak sempat tersampaikan dengan jelas kepada Tan Bun An.',
+          'Tujuh guci menjadi bagian penting dalam legenda Pulau Kemaro dan menggambarkan pentingnya komunikasi.'
       },
       {
-        heading: 'Kesalahpahaman di Dermaga Sungai Musi',
+        heading: 'Kesalahpahaman di Sungai Musi',
         content:
-          'Ketika kapal pembawa tujuh guci tiba di perairan Sungai Musi, Tan Bun An menyambutnya dengan penuh suka cita. Namun betapa terkejut dan kecewanya ia ketika membuka tutup guci pertama dan hanya melihat tumpukan sayur sawi asin yang berbau tajam.\n\nDiliputi rasa malu dan amarah karena mengira orang tuanya mempermainkannya di hadapan calon mertua, Tan Bun An mengangkat satu per satu guci tersebut dan melemparnya ke dasar Sungai Musi tanpa memeriksa bagian bawahnya. Saat melempar guci ketujuh, guci itu membentur tepi geladak kapal hingga pecah—dan berhamburanlah kilauan batangan emas dari balik lapisan sawi asin!',
+          'Ketika kapal tiba di Sungai Musi, Tan Bun An menyambut kiriman keluarganya dengan penuh harapan. Namun, ketika membuka salah satu guci, ia hanya melihat sawi asin di bagian atasnya.\n\nKarena tidak mengetahui adanya emas yang tersembunyi di bawah sayuran tersebut, Tan Bun An merasa kecewa. Dalam kemarahannya, ia dikisahkan membuang guci-guci itu ke Sungai Musi.\n\nKetika guci terakhir pecah, terlihatlah batangan emas yang selama ini tersembunyi di dalamnya. Tan Bun An pun menyadari kesalahannya karena telah bertindak tanpa memeriksa isi guci secara menyeluruh.',
         highlight:
-          'Penyesalan mendalam seketika menyelimuti Tan Bun An menyadari ketergesa-gesaannya menilai sesuatu hanya dari permukaan luar.',
+          'Peristiwa tujuh guci mengajarkan agar seseorang tidak terburu-buru mengambil keputusan berdasarkan apa yang terlihat di permukaan.'
       },
       {
-        heading: 'Pengorbanan Setia & Munculnya Pulau Kemaro',
+        heading: 'Kisah Cinta dan Munculnya Pulau Kemaro',
         content:
-          'Tanpa berpikir panjang, Tan Bun An melompat terjun ke dalam derasnya aliran Sungai Musi untuk mengambil kembali emas hantaran pernikahannya. Melihat calon suaminya tak kunjung muncul ke permukaan, Siti Fatimah berkata kepada para pengawalnya: "Jika kelak muncul gundukan tanah di tempat kami tenggelam, itulah tanda cinta sejati kami."\n\nSiti Fatimah pun turut terjun menyusul Tan Bun An ke dalam sungai. Tidak lama berselang, dari dasar Sungai Musi perlahan muncul sebuah gundukan daratan baru yang uniknya tidak pernah tenggelam meskipun air Sungai Musi sedang pasang tinggi. Masyarakat menamainya "Pulau Kemaro" (berasal dari kata "kemarau" yang berarti selalu kering).',
+          'Setelah mengetahui bahwa emas telah terbuang ke sungai, Tan Bun An dikisahkan melompat ke Sungai Musi untuk mengambilnya kembali. Namun, ia tidak kunjung muncul ke permukaan.\n\nSiti Fatimah yang melihat kejadian tersebut merasa sangat kehilangan. Dalam legenda yang berkembang di masyarakat, ia kemudian ikut terjun ke sungai untuk menyusul Tan Bun An.\n\nKeduanya dipercaya tenggelam di tempat tersebut. Tidak lama kemudian, muncul gundukan daratan di tengah Sungai Musi yang kemudian dikenal dengan nama Pulau Kemaro.\n\nKisah munculnya pulau tersebut merupakan bagian dari legenda yang diwariskan secara turun-temurun oleh masyarakat Palembang.',
         highlight:
-          'Kisah Pulau Kemaro mengajarkan dua pesan abadi: kesetiaan yang tulus serta bahaya mengambil keputusan saat emosi tanpa memeriksa kebenaran secara menyeluruh.',
+          'Legenda Pulau Kemaro diwariskan sebagai kisah cinta dan kesetiaan Tan Bun An dan Siti Fatimah, bukan sebagai peristiwa sejarah yang telah terverifikasi.'
       },
       {
-        heading: 'Pulau Kemaro sebagai Ikon Wisata Budaya Palembang',
+        heading: 'Pulau Kemaro sebagai Warisan Budaya Palembang',
         content:
-          'Hingga kini, Pulau Kemaro yang terletak sekitar 6 kilometer di sebelah hilir Jembatan Ampera menjadi salah satu destinasi wisata sejarah dan budaya paling ikonik di Palembang.\n\nDi pulau ini berdiri megah Pagoda berlantai sembilan, Klenteng Hok Tjing Bio, makam simbolis Tan Bun An dan Siti Fatimah, serta sebatang pohon beringin besar yang dijuluki "Pohon Cinta". Setiap perayaan Cap Go Meh, ribuan wisatawan lokal maupun mancanegara memadati Pulau Kemaro.',
+          'Pulau Kemaro terletak di kawasan Sungai Musi, Kota Palembang, Sumatera Selatan. Pulau ini dikenal sebagai salah satu tujuan wisata sejarah dan budaya yang memperlihatkan keberagaman tradisi masyarakat setempat.\n\nDi kawasan tersebut terdapat pagoda sembilan lantai, Klenteng Hok Tjing Bio, serta tempat-tempat yang dikaitkan dengan legenda Tan Bun An dan Siti Fatimah. Pulau Kemaro juga dikenal sebagai lokasi perayaan Cap Go Meh yang menarik perhatian masyarakat dan wisatawan.\n\nKeberadaan bangunan dan tradisi budaya di pulau ini memperlihatkan hubungan antara kebudayaan Tionghoa dan masyarakat Palembang.',
         highlight:
-          'Pulau Kemaro menjadi simbol keharmonisan akulturasi budaya Melayu Palembang dan Tionghoa yang telah terjalin ratusan tahun.',
-      },
+          'Pulau Kemaro tidak hanya dikenal melalui legendanya, tetapi juga sebagai salah satu simbol keberagaman budaya dan wisata Kota Palembang.'
+      }
     ],
+
     glossary: [
       {
         term: 'Pulau Kemaro',
-        meaning: 'Pulau delta di tengah Sungai Musi Palembang yang namanya berasal dari kata "kemarau" karena tidak pernah terendam saat sungai pasang.',
+        meaning:
+          'Pulau di kawasan Sungai Musi, Palembang, yang dikenal melalui legenda Tan Bun An dan Siti Fatimah serta wisata budayanya.'
+      },
+      {
+        term: 'Tan Bun An',
+        meaning:
+          'Saudagar muda asal Tiongkok yang menjadi tokoh utama dalam legenda Pulau Kemaro.'
+      },
+      {
+        term: 'Siti Fatimah',
+        meaning:
+          'Tokoh putri Palembang yang dikisahkan menjalin hubungan cinta dengan Tan Bun An.'
       },
       {
         term: 'Sawi Asin',
-        meaning: 'Sayuran awetan yang diletakkan orang tua Tan Bun An di bagian atas guci untuk menyamarkan batangan emas dari bajak laut.',
-      },
-      {
-        term: 'Pagoda Lantai Sembilan',
-        meaning: 'Bangunan menara ikonik di Pulau Kemaro yang menjadi penanda lanskap wisata Sungai Musi.',
+        meaning:
+          'Sayuran awetan yang dalam legenda digunakan untuk menutupi emas di dalam tujuh guci.'
       },
       {
         term: 'Cap Go Meh',
-        meaning: 'Perayaan malam ke-15 setelah Tahun Baru Imlek yang selalu dirayakan meriah di Pulau Kemaro Palembang.',
-      },
+        meaning:
+          'Perayaan pada hari ke-15 setelah Tahun Baru Imlek yang menjadi salah satu tradisi budaya di Pulau Kemaro.'
+      }
     ],
+
     funFact:
-      'Meskipun berada tepat di tengah aliran Sungai Musi yang mengalami pasang-surut setiap hari, daratan Pulau Kemaro tidak pernah tenggelam oleh air sungai—sehingga masyarakat Palembang tempo dulu menamainya "Kemaro" (kemarau/kering)!',
+      'Pulau Kemaro merupakan salah satu destinasi wisata budaya di Palembang. Nama Kemaro sering dihubungkan dengan kata kemarau karena pulau ini dikenal sebagai daratan yang tetap terlihat ketika permukaan Sungai Musi mengalami perubahan.',
+
     miniQuiz: {
-      question: 'Apa pesan moral utama yang dapat dipetik dari peristiwa Tan Bun An melempar guci-guci ke Sungai Musi?',
-      options: ['Jangan tergesa-gesa mengambil keputusan saat marah sebelum memeriksa kebenaran secara menyeluruh', 'Jangan pernah berlayar di musim hujan', 'Jangan menyimpan barang berharga di kapal'],
+      question:
+        'Apa yang tersembunyi di bagian bawah tujuh guci dalam legenda Pulau Kemaro?',
+      options: [
+        'Batangan emas',
+        'Perhiasan perak',
+        'Batu permata'
+      ],
       answerIndex: 0,
-      explanation: 'Tepat! Tan Bun An menyesal karena terburu-buru marah melihat sawi asin di permukaan guci tanpa memeriksa emas yang tersimpan di bagian dasarnya.',
+      explanation:
+        'Benar! Dalam legenda Pulau Kemaro, tujuh guci tersebut dikisahkan menyimpan batangan emas di bawah lapisan sawi asin.'
     },
+
+    references: [
+      {
+        title:
+          'Perancangan buku ilustrasi cerita rakyat Pulau Kemaro dari Palembang',
+        author: 'Enggo dan Mahardika',
+        year: 2023,
+        type: 'Jurnal ilmiah',
+        url: 'https://doi.org/10.37817/ikraith-humaniora.v7i1.2273'
+      },
+      {
+        title:
+          'Promosi Pulau Kemaro sebagai wisata sejarah Kota Palembang',
+        author: 'Hanadya, Auliana, dan Purwanto',
+        year: 2023,
+        type: 'Jurnal ilmiah',
+        url: 'https://doi.org/10.36908/jimpa.v3i1.168'
+      }
+    ],
+
+    verificationNote:
+      'Referensi jurnal perlu diperiksa pada naskah lengkap. Sumber wisata tidak boleh dijadikan bukti sejarah atas peristiwa dalam legenda.'
   },
 
+  
   'si-pahit-lidah': {
     readTime: '12 Menit Baca',
     xp: 100,
-    subtitle: 'Legenda Pendekar Sakti Serunting dari Dataran Tinggi Besemah',
+    subtitle: 'Legenda Kesaktian Pangeran Serunting dari Tanah Besemah',
+
+    contentNote:
+      'Cerita ini merupakan adaptasi legenda Si Pahit Lidah yang berkembang dalam masyarakat Sumatera Selatan. Kisah Pangeran Serunting dan Aria Tebing merupakan unsur tradisi lisan. Hubungan legenda dengan peninggalan megalitikum Pasemah merupakan kepercayaan masyarakat, bukan kesimpulan arkeologis.',
+
     chapters: [
       {
-        heading: 'Asal-Usul Pangeran Serunting & Aria Tebing',
+        heading: 'Asal-Usul Pangeran Serunting dan Aria Tebing',
         content:
-          'Alkisah di wilayah dataran tinggi Besemah (kini mencakup Kota Pagar Alam dan Kabupaten Lahat, Sumatera Selatan), hiduplah seorang pemuda tangguh bernama Pangeran Serunting. Ia memiliki seorang adik ipar bernama Aria Tebing.\n\nAwalnya keduanya hidup rukun berdampingan mengelola kebun di lereng Bukit Barisan. Namun suatu hari muncul perselisihan mengenai pembagian batas kebun yang ditumbuhi cendawan (jamur) emas dan cendawan biasa, yang memicu pertikaian hebat di antara keduanya.',
+          'Menurut cerita rakyat masyarakat Sumatera Selatan, dahulu hiduplah seorang tokoh bernama Pangeran Serunting di wilayah Besemah. Ia dikenal sebagai sosok yang memiliki kemampuan luar biasa dan memiliki hubungan keluarga dengan Aria Tebing.\n\nDalam salah satu versi cerita, Serunting dan Aria Tebing terlibat perselisihan mengenai pembagian hasil tanaman yang tumbuh di lahan mereka. Perselisihan tersebut berkembang menjadi pertentangan yang membuat hubungan keduanya tidak lagi harmonis.\n\nSerunting kemudian memutuskan meninggalkan tempat tinggalnya untuk mencari kekuatan dan memperdalam ilmu kesaktian.',
         highlight:
-          'Karena merasa kalah dalam adu kesaktian melawan Aria Tebing, Serunting memutuskan pergi mengembara untuk memperdalam ilmu kanuragan.',
+          'Perselisihan antara Serunting dan Aria Tebing menjadi awal perjalanan tokoh yang kemudian dikenal sebagai Si Pahit Lidah.'
       },
       {
-        heading: 'Bertapa di Gunung Siguntang & Kesaktian Ucapan',
+        heading: 'Pertapaan dan Anugerah Kesaktian',
         content:
-          'Serunting berjalan jauh menuju Bukit Siguntang di Palembang dan bertapa dengan penuh ketekunan di bawah rumpun pohon bambu yang rindang. Setelah berbulan-bulan menahan lapar dan mengendalikan hawa nafsu, ia memperoleh anugerah kesaktian yang luar biasa.\n\nKesaktian itu bukan berupa senjata tajam, melainkan kekuatan pada lisannya: setiap perkataan yang terucap dari mulut Serunting akan langsung berubah menjadi kenyataan dalam sekejap!',
+          'Dalam salah satu versi legenda, Serunting melakukan perjalanan menuju kawasan Bukit Siguntang di Palembang. Ia kemudian bertapa dengan tekun untuk memperoleh kesaktian.\n\nSetelah menjalani pertapaan, Serunting dikisahkan mendapatkan kekuatan luar biasa yang terletak pada perkataannya. Setiap ucapan yang keluar dari mulutnya dipercaya dapat menjadi kenyataan. Bahkan, sesuatu yang diucapkannya dapat berubah menjadi batu.\n\nKesaktian tersebut menjadi bagian utama dari kisah yang kemudian diwariskan masyarakat.',
         highlight:
-          'Sejak saat itu, masyarakat menjulukinya "Si Pahit Lidah" karena ucapannya mampu mengubah apa saja menjadi batu.',
+          'Kesaktian melalui ucapan inilah yang membuat Serunting mendapatkan julukan Si Pahit Lidah.'
       },
       {
-        heading: 'Jejak Arca Batu di Tanah Pasemah',
+        heading: 'Perjalanan Si Pahit Lidah',
         content:
-          'Dalam perjalanan pulang dari Palembang menuju Tanah Besemah, Si Pahit Lidah melewati berbagai dusun, sungai, dan perbukitan. Ketika bertemu orang-orang yang bersikap sombong atau menantangnya, ucapan Si Pahit Lidah seketika mengubah mereka menjadi batu.\n\nMenurut cerita rakyat setempat, gugusan arca batu kuno yang tersebar di dataran tinggi Pasemah (Lahat dan Pagar Alam)—seperti Batu Macan, Batu Gajah, dan arca manusia menunggang kerbau—diyakini sebagai jejak peninggalan legenda Si Pahit Lidah.',
+          'Setelah memperoleh kesaktian, Serunting melanjutkan perjalanan ke berbagai wilayah. Dalam perjalanan tersebut, ia bertemu dengan banyak orang dan mengalami berbagai peristiwa.\n\nMenurut legenda, perkataan Serunting dapat membawa perubahan terhadap orang maupun benda yang ditemuinya. Karena kekuatan tersebut, masyarakat mulai mengenalnya sebagai sosok yang harus dihormati dan tidak boleh diperlakukan dengan sembarangan.\n\nKisah perjalanan Si Pahit Lidah kemudian berkembang menjadi bagian dari cerita rakyat masyarakat Besemah dan wilayah Sumatera Selatan lainnya.',
         highlight:
-          'Secara arkeologis, arca-arca batu di Pasemah merupakan situs megalitikum prasejarah berusia ribuan tahun yang sangat berharga.',
+          'Legenda Si Pahit Lidah menggambarkan bagaimana ucapan seseorang dipercaya memiliki kekuatan dan akibat yang besar.'
       },
       {
-        heading: 'Pertemuan Kembali & Kesadaran Akan Kebijaksanaan',
+        heading: 'Legenda dan Peninggalan Megalitikum Pasemah',
         content:
-          'Setibanya kembali di kampung halamannya, Si Pahit Lidah menyadari bahwa kesaktian ucapannya justru membuat orang-orang di sekitarnya hidup dalam ketakutan. Ia pun merenung dan berjanji tidak lagi menggunakan kekuatannya untuk melampiaskan amarah.\n\nSebaliknya, ia mulai menggunakan ucapannya untuk membantu warga membuka lahan pertanian, mendatangkan sumber air bersih, serta menjaga kedamaian masyarakat Besemah.',
+          'Wilayah Besemah, khususnya kawasan Lahat dan Pagar Alam, dikenal memiliki peninggalan megalitikum berupa arca batu, batu berukir, dan berbagai bentuk peninggalan prasejarah.\n\nDalam cerita rakyat setempat, sebagian peninggalan batu tersebut sering dikaitkan dengan kesaktian Si Pahit Lidah. Masyarakat menghubungkan perubahan manusia atau benda menjadi batu dalam legenda dengan keberadaan arca-arca yang ditemukan di wilayah tersebut.\n\nMeskipun demikian, peninggalan megalitikum Pasemah merupakan warisan arkeologis prasejarah. Hubungannya dengan Si Pahit Lidah merupakan bagian dari kepercayaan dan penuturan masyarakat, bukan kesimpulan ilmiah bahwa arca tersebut berasal dari kutukan tokoh legenda.',
         highlight:
-          'Legenda Si Pahit Lidah bertemu pula dengan kisah Si Mata Empat (Aria Tebing) sebagai pengingat bahwa setiap kekuatan selalu memiliki penyeimbang.',
+          'Legenda Si Pahit Lidah dan peninggalan megalitikum Pasemah merupakan dua warisan budaya yang saling berkaitan dalam ingatan masyarakat, tetapi harus dibedakan antara cerita rakyat dan bukti arkeologi.'
       },
       {
-        heading: 'Petuah Luhur: "Mulutmu Harimaumu"',
+        heading: 'Pesan Moral dari Si Pahit Lidah',
         content:
-          'Cerita rakyat Si Pahit Lidah diwariskan dari generasi ke generasi di Sumatera Selatan sebagai pendidikan karakter yang kuat. Kisah ini mengajarkan bahwa kata-kata yang keluar dari lisan seseorang memiliki kekuatan besar—dapat menyembuhkan dan membangun semangat, namun juga dapat melukai hati sesama jika diucapkan tanpa kendali.',
+          'Cerita Si Pahit Lidah diwariskan dari generasi ke generasi sebagai bagian dari kekayaan budaya Sumatera Selatan. Di balik kisah kesaktiannya, terdapat pesan mengenai pentingnya menjaga perkataan dan mengendalikan emosi.\n\nSetiap ucapan dapat memengaruhi perasaan dan kehidupan orang lain. Perkataan yang baik dapat membangun hubungan, sedangkan perkataan yang buruk dapat menimbulkan perselisihan.\n\nOleh karena itu, legenda Si Pahit Lidah dapat dijadikan sarana pembelajaran karakter agar generasi muda lebih bijaksana dalam berbicara dan bertindak.',
         highlight:
-          'Nama Si Pahit Lidah kini menjadi bagian tak terpisahkan dari narasi wisata budaya dan sejarah megalitikum di Pagar Alam dan Lahat.',
-      },
+          'Pesan utama legenda Si Pahit Lidah adalah pentingnya menjaga lisan karena setiap perkataan memiliki konsekuensi.'
+      }
     ],
+
     glossary: [
       {
         term: 'Si Pahit Lidah',
-        meaning: 'Julukan bagi Pangeran Serunting dari Tanah Besemah yang memiliki kesaktian setiap ucapannya langsung menjadi kenyataan atau batu.',
+        meaning:
+          'Julukan Pangeran Serunting dalam legenda Sumatera Selatan karena kesaktian perkataannya yang dipercaya dapat menjadi kenyataan.'
       },
       {
-        term: 'Aria Tebing (Si Mata Empat)',
-        meaning: 'Adik ipar sekaligus rival Pangeran Serunting dalam legenda rakyat Tanah Besemah.',
+        term: 'Pangeran Serunting',
+        meaning:
+          'Tokoh utama dalam legenda Si Pahit Lidah yang berasal dari tradisi cerita rakyat Besemah.'
       },
       {
-        term: 'Situs Megalitikum Pasemah',
-        meaning: 'Kumpulan peninggalan arca batu besar prasejarah di Lahat dan Pagar Alam yang sering dikaitkan dengan legenda Si Pahit Lidah.',
+        term: 'Aria Tebing',
+        meaning:
+          'Tokoh yang memiliki hubungan keluarga dan perselisihan dengan Serunting dalam salah satu versi legenda.'
+      },
+      {
+        term: 'Besemah',
+        meaning:
+          'Wilayah budaya di Sumatera Selatan yang berkaitan dengan kawasan Pagar Alam dan sekitarnya.'
+      },
+      {
+        term: 'Megalitikum Pasemah',
+        meaning:
+          'Peninggalan kebudayaan prasejarah berupa struktur dan arca batu yang ditemukan di kawasan Lahat dan Pagar Alam.'
       },
       {
         term: 'Bukit Siguntang',
-        meaning: 'Bukit bersejarah di Kota Palembang yang diyakini sebagai tempat pertapaan Pangeran Serunting sekaligus peninggalan era Sriwijaya.',
-      },
+        meaning:
+          'Bukit bersejarah di Palembang yang dikaitkan dengan pertapaan Serunting dalam salah satu versi legenda.'
+      }
     ],
+
     funFact:
-      'Kawasan dataran tinggi Pasemah di Kabupaten Lahat dan Kota Pagar Alam memiliki konsentrasi situs megalitikum (arca batu kuno) terlengkap di Pulau Sumatera, yang oleh masyarakat lokal dihubungkan dengan legenda perjalanan Si Pahit Lidah!',
+      'Kawasan Pasemah di Sumatera Selatan memiliki banyak peninggalan megalitikum. Keberadaan arca dan batu-batu prasejarah tersebut menjadi bagian dari warisan arkeologi sekaligus cerita dan kepercayaan masyarakat setempat.',
+
     miniQuiz: {
-      question: 'Di manakah Pangeran Serunting bertapa hingga memperoleh kesaktian Si Pahit Lidah?',
-      options: ['Bukit Siguntang, Palembang', 'Pulau Kemaro', 'Tepi Danau Ranau'],
+      question:
+        'Mengapa Pangeran Serunting mendapatkan julukan Si Pahit Lidah?',
+      options: [
+        'Karena memiliki kekuatan pada perkataannya',
+        'Karena tidak pernah berbicara kepada orang lain',
+        'Karena selalu menggunakan senjata dalam pertarungan'
+      ],
       answerIndex: 0,
-      explanation: 'Benar! Menurut legenda, Pangeran Serunting bertapa di bawah pohon bambu di Bukit Siguntang hingga memperoleh kesaktian ucapannya menjadi kenyataan.',
+      explanation:
+        'Benar! Menurut legenda, perkataan Serunting dipercaya memiliki kekuatan yang dapat membuat sesuatu menjadi kenyataan.'
     },
+
+    references: [
+      {
+        title:
+          'Penguatan karakter siswa SD melalui cerita rakyat Sumatera Selatan: Si Pahit Lidah',
+        author:
+          'Azzahra, Zamhari, Syafitri, Sartika, dan Khoirunnisa',
+        year: 2025,
+        type: 'Jurnal ilmiah',
+        url: 'https://doi.org/10.37081/jipdas.v5i2.2599'
+      }
+    ],
+
+    verificationNote:
+      'Jurnal tahun 2025 digunakan sebagai rujukan pemanfaatan cerita untuk pendidikan karakter, bukan bukti seluruh detail alur legenda. Detail versi Serunting, Aria Tebing, dan lokasi pertapaan masih perlu dicocokkan dengan sumber cerita rakyat khusus.'
   },
 
+  
   'dayang-merindu': {
-    readTime: '10 Menit Baca',
+    readTime: '12 Menit Baca',
     xp: 100,
-    subtitle: 'Hikayat Keteguhan Hati & Pengorbanan Putri dari Musi Rawas',
+    subtitle: 'Hikayat Kepahlawanan dan Cinta dalam Tradisi Lisan Sumatera Selatan',
+
+    contentNote:
+      'Cerita ini merupakan adaptasi salah satu versi hikayat Dayang Rindu yang didokumentasikan dalam tradisi lisan Sumatera Selatan. Hikayat Dayang Rindu memiliki beberapa versi dengan perbedaan tokoh, latar, dan penyelesaian cerita. Narasi ini tidak dimaksudkan sebagai satu-satunya versi yang benar.',
+
     chapters: [
       {
-        heading: 'Kecantikan & Budi Pekerti Sang Putri Pedalaman',
+        heading: 'Asal-Usul Dayang Rindu dari Tanjung Iran',
         content:
-          'Di sebuah dusun yang asri di tepi aliran sungai wilayah Musi Rawas, Sumatera Selatan, hiduplah seorang gadis berparas sangat rupawan bernama Dayang Merindu. Namun bukan hanya kecantikannya yang membuat ia dikagumi, melainkan keluhuran budi pekerti, tutur katanya yang lembut, serta bakti luar biasa kepada kedua orang tuanya.\n\nDayang Merindu gemar membantu warga desa menenun kain serta merawat tanaman obat di sekitar dusun sehingga ia sangat dicintai oleh masyarakat setempat.',
+          'Dalam tradisi lisan masyarakat Sumatera Selatan, dikenal sebuah kisah epik yang menceritakan seorang putri bernama Dayang Rindu. Ia berasal dari sebuah negeri bernama Tanjung Iran dan dikenal karena kecantikannya.\n\nDayang Rindu telah memiliki ikatan pertunangan dengan seorang pemuda bernama Bayi Radin. Kehidupan mereka kemudian berubah ketika kabar mengenai kecantikan Dayang Rindu sampai kepada penguasa Kesultanan Palembang.\n\nKisah ini diwariskan dalam berbagai versi oleh masyarakat Sumatera Selatan.',
         highlight:
-          'Kabar mengenai kecantikan paras dan kebaikan hati Dayang Merindu tersebar luas melintasi batas negeri.',
+          'Dayang Rindu merupakan tokoh utama dalam tradisi tutur yang menghubungkan kisah Tanjung Iran dengan Kesultanan Palembang.'
       },
       {
-        heading: 'Datangnya Pinangan Penguasa yang Zalim',
+        heading: 'Keinginan Sultan Palembang',
         content:
-          'Suatu ketika, seorang penguasa dari negeri seberang yang terkenal bengis dan sewenang-wenang mendengar kabar tentang Dayang Merindu. Ia datang membawa pasukan bersenjata untuk meminang Dayang Merindu secara paksa.\n\nPenguasa tersebut memberikan ancaman keras: apabila lamarannya ditolak, pasukannya akan membumihanguskan dusun tempat tinggal Dayang Merindu beserta seluruh penduduknya.',
+          'Dalam salah satu versi hikayat, Sultan Palembang yang juga disebut Pangeran Riya mendengar kabar tentang kecantikan Dayang Rindu. Ia kemudian menginginkan Dayang Rindu menjadi istrinya.\n\nPadahal, Dayang Rindu telah memiliki tunangan. Keinginan Sultan tersebut menimbulkan persoalan karena tidak memperhatikan ikatan yang telah dimiliki sang putri.\n\nSultan kemudian mempersiapkan rombongan dari Palembang untuk menuju Tanjung Iran. Kedatangan rombongan tersebut menjadi awal munculnya konflik dalam hikayat.',
         highlight:
-          'Dayang Merindu dihadapkan pada pilihan berat antara mempertahankan kebebasan dirinya atau menyelamatkan nyawa keluarga dan warga sekampungnya.',
+          'Konflik dalam hikayat bermula dari keinginan penguasa yang tidak menghormati pilihan dan ikatan Dayang Rindu.'
       },
       {
-        heading: 'Keteguhan Prinsip & Pengorbanan Mulia',
+        heading: 'Penolakan dan Konflik Tanjung Iran',
         content:
-          'Dengan ketenangan jiwa dan keberanian yang luar biasa, Dayang Merindu menolak tunduk pada kesewenang-wenangan tanpa mengorbankan keselamatan masyarakatnya. Ia berpamitan kepada kedua orang tuanya sambil berpesan agar warga desa tetap hidup rukun dan menjaga tanah kelahiran mereka.\n\nDalam berbagai versi sastra tutur Musi Rawas, pengorbanan suci Dayang Merindu menjadi titik balik yang menggagalkan niat jahat penguasa zalim tersebut sehingga dusun kelahirannya tetap selamat dan damai.',
+          'Ketika rombongan Palembang tiba di Tanjung Iran, masyarakat setempat menghadapi kedatangan mereka dengan berbagai perasaan. Keluarga Dayang Rindu mengetahui bahwa kedatangan rombongan tersebut berkaitan dengan keinginan Sultan.\n\nDayang Rindu telah bertunangan dengan Bayi Radin. Keluarga dan para pendekar Tanjung Iran tidak menerima tindakan yang dianggap sebagai kesewenang-wenangan tersebut.\n\nDalam berbagai versi hikayat, peristiwa ini berkembang menjadi peperangan antara pihak Tanjung Iran dan rombongan Kesultanan Palembang.',
         highlight:
-          'Dayang Merindu memilih menjaga kehormatan diri dan keselamatan orang banyak di atas kepentingan pribadinya sendiri.',
+          'Konflik Dayang Rindu bukan sekadar persoalan cinta, melainkan juga menggambarkan pertentangan antara kekuasaan dan kehormatan masyarakat.'
       },
       {
-        heading: 'Simbol Martabat Perempuan Sumatera Selatan',
+        heading: 'Perjuangan Para Pendekar',
         content:
-          'Bagi masyarakat Musi Rawas dan Lubuklinggau, tokoh Dayang Merindu merupakan simbol kemuliaan dan keteguhan prinsip perempuan Sumatera Selatan. Ceritanya mengajarkan bahwa kelembutan sikap bukan berarti kelemahan, melainkan kekuatan batin yang kokoh dalam membela kebenaran.',
+          'Peperangan antara Tanjung Iran dan Palembang melibatkan sejumlah tokoh yang memiliki peranan penting dalam hikayat, seperti Kerie Carang, Wayang Semu, Singalarang, Bayi Cili, dan Bayi Radin.\n\nMereka dikisahkan berjuang menghadapi konflik yang terjadi akibat keinginan Sultan Palembang. Pertempuran tersebut membawa kesedihan dan kehilangan bagi kedua belah pihak.\n\nDalam salah satu versi cerita, Bayi Radin turut mengalami nasib tragis dalam peperangan. Sementara itu, Dayang Rindu harus menghadapi kehilangan orang-orang yang dicintainya.',
         highlight:
-          'Kisah ini sering disampaikan oleh para tetua adat kepada generasi muda sebagai teladan rasa cinta tanah air dan bakti kepada orang tua.',
+          'Kisah perjuangan para pendekar memperlihatkan nilai keberanian, kesetiaan, dan pengorbanan dalam mempertahankan kehormatan.'
       },
       {
-        heading: 'Pelestarian dalam Seni Pertunjukan & Sastra Daerah',
+        heading: 'Akhir Kisah dan Warisan Tradisi Lisan',
         content:
-          'Hikayat Dayang Merindu terus hidup hingga masa kini melalui lomba bertutur cerita rakyat tingkat pelajar, pementasan drama tari daerah, serta diabadikan sebagai nama gedung kesenian dan taman budaya di wilayah Lubuklinggau dan Musi Rawas.',
+          'Dalam salah satu versi hikayat Dayang Rindu, setelah peperangan dan berbagai kehilangan yang dialami, Dayang Rindu tidak bersedia menerima keinginan Sultan Palembang. Ia kemudian dikisahkan mengalami akhir yang tragis sebelum keinginan Sultan dapat terwujud.\n\nHikayat Dayang Rindu memiliki beberapa versi dengan perbedaan tokoh, alur, dan penyelesaian. Hikayat ini terus diwariskan sebagai salah satu kekayaan sastra lisan Sumatera Selatan dan menjadi bahan adaptasi dalam berbagai bentuk karya sastra serta pertunjukan.',
         highlight:
-          'Melestarikan hikayat Dayang Merindu berarti merawat ingatan sastra lisan dari wilayah barat Sumatera Selatan.',
-      },
+          'Dayang Rindu merupakan warisan tradisi lisan yang penting untuk dilestarikan sekaligus dipahami melalui keberagaman versinya.'
+      }
     ],
+
     glossary: [
       {
-        term: 'Dayang Merindu',
-        meaning: 'Tokoh putri legendaris dari Musi Rawas yang dikenang karena kecantikan budi, keteguhan prinsip, dan pengorbanannya bagi warga dusun.',
+        term: 'Dayang Rindu',
+        meaning:
+          'Tokoh utama dalam hikayat tradisi lisan Sumatera Selatan yang berasal dari Tanjung Iran.'
       },
       {
-        term: 'Musi Rawas',
-        meaning: 'Kabupaten di bagian barat Sumatera Selatan yang dialiri Sungai Musi dan Sungai Rawas dengan tradisi sastra tutur Melayu yang kaya.',
+        term: 'Tanjung Iran',
+        meaning:
+          'Negeri yang menjadi latar asal Dayang Rindu dalam hikayat.'
       },
       {
-        term: 'Sastra Tutur',
-        meaning: 'Tradisi penyampaian cerita rakyat, hikayat, dan petuah adat secara lisan dari generasi tua ke generasi muda.',
+        term: 'Bayi Radin',
+        meaning:
+          'Tokoh yang dikisahkan sebagai tunangan atau kekasih Dayang Rindu dalam salah satu versi hikayat.'
       },
       {
-        term: 'Marwah Diri',
-        meaning: 'Kehormatan dan harga diri yang dijunjung tinggi oleh tokoh Dayang Merindu.',
+        term: 'Pangeran Riya',
+        meaning:
+          'Tokoh penguasa Palembang dalam salah satu versi hikayat Dayang Rindu.'
       },
+      {
+        term: 'Tradisi Lisan',
+        meaning:
+          'Warisan budaya berupa cerita, pengetahuan, dan nilai masyarakat yang disampaikan dari generasi ke generasi melalui tuturan.'
+      },
+      {
+        term: 'Hikayat',
+        meaning:
+          'Karya sastra berbentuk prosa yang menceritakan tokoh, peristiwa, dan nilai kehidupan dalam tradisi sastra Melayu.'
+      }
     ],
+
     funFact:
-      'Nama Dayang Merindu begitu melekat di hati masyarakat Sumatera Selatan bagian barat hingga diabadikan menjadi nama Gedung Kesenian dan pusat kegiatan budaya di Kota Lubuklinggau dan Kabupaten Musi Rawas!',
+      'Hikayat Dayang Rindu memiliki beberapa versi yang berkembang di Sumatera Selatan. Kisahnya juga pernah menjadi bahan adaptasi ke dalam bentuk karya sastra. Hal ini memperlihatkan bahwa tradisi lisan dapat terus berkembang melalui berbagai bentuk media.',
+
     miniQuiz: {
-      question: 'Dari wilayah kabupaten manakah hikayat cerita rakyat Dayang Merindu berasal?',
-      options: ['Musi Rawas (dan Lubuklinggau)', 'Ogan Komering Ilir', 'Banyuasin'],
+      question:
+        'Siapakah tokoh yang menjadi tunangan Dayang Rindu dalam salah satu versi hikayat?',
+      options: [
+        'Bayi Radin',
+        'Kerie Carang',
+        'Pangeran Serunting'
+      ],
       answerIndex: 0,
-      explanation: 'Benar! Kisah Dayang Merindu merupakan cerita rakyat legendaris yang berasal dari masyarakat Musi Rawas dan Lubuklinggau, Sumatera Selatan.',
+      explanation:
+        'Benar! Bayi Radin merupakan tokoh yang dikisahkan sebagai tunangan atau kekasih Dayang Rindu dalam salah satu versi hikayat.'
     },
-  },
+
+    references: [
+      {
+        title:
+          'Adaptasi genre epik "Dayang Rindu", tradisi lisan Sumatra Selatan',
+        author: 'Susanto, D. A.',
+        year: 2022,
+        type: 'Artikel penelitian lembaga pemerintah',
+        url:
+          'https://badanbahasa.kemendikdasmen.go.id/artikel-detail/849/adaptasi-genre-epik-dayang-rindu-tradisi-lisan-sumatra-selatan'
+      }
+    ],
+
+    verificationNote:
+      'Artikel Badan Bahasa tahun 2022 menjadi rujukan utama. Nama tokoh, hubungan antartokoh, dan akhir cerita perlu dicocokkan dengan teks versi yang digunakan. Jangan menggabungkan unsur dari beberapa versi tanpa memberikan keterangan adaptasi.'
+  }
 };

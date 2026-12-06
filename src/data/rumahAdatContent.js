@@ -7,344 +7,417 @@ export const rumahAdatModules = {
       {
         heading: 'Sejarah & Filosofi Bentuk Limas',
         content:
-          'Rumah Limas merupakan rumah adat paling ikonik dari Kota Palembang, Sumatera Selatan, yang berkembang pesat sejak masa Kesultanan Palembang Darussalam (abad ke-17 hingga ke-19). Nama "Limas" berasal dari bentuk atapnya yang menyerupai bangun ruang limas atau piramida terpenggal dengan sudut kemiringan sekitar 45 hingga 60 derajat.\n\nSecara kosmologis, masyarakat Palembang tempo dulu membangun Rumah Limas menghadap ke arah timur dan barat (mengikuti jalur terbit dan terbenamnya matahari) sebagai simbol keseimbangan hidup antara alam dunia dan spiritualitas. Rumah ini berdiri di atas tiang-tiang panggung setinggi 1,5 hingga 2 meter untuk menyesuaikan diri dengan kondisi geografis Palembang yang didominasi rawa pasang-surut serta aliran Sungai Musi.',
+          'Rumah Limas merupakan rumah adat ikonik dari Palembang, Sumatera Selatan. Rumah ini berkembang sebagai hunian masyarakat Palembang dan dikenal melalui bentuk bangunannya yang berdiri di atas tiang panggung. Nama Limas merujuk pada bentuk atapnya yang menyerupai limas.\n\nBentuk rumah panggung merupakan penyesuaian terhadap lingkungan Palembang yang memiliki banyak kawasan rawa dan aliran sungai. Konstruksi tersebut membantu melindungi bagian dalam rumah dari genangan air sekaligus mendukung sirkulasi udara.',
         highlight:
-          'Bentuk atap limas yang tinggi menciptakan ruang rongga udara luas di bawah atap sehingga suhu di dalam rumah tetap sejuk meski cuaca pesisir terik.',
+          'Rumah Limas memperlihatkan kemampuan masyarakat Palembang menyesuaikan arsitektur hunian dengan kondisi lingkungan sungai dan rawa.'
       },
       {
         heading: 'Lima Tingkatan Lantai Kekijing',
         content:
-          'Ciri arsitektur paling terkenal dari Rumah Limas adalah lantainya yang berundak-undak dengan selisih ketinggian sekitar 30 hingga 40 sentimeter per tingkat. Tingkatan lantai ini disebut "kekijing" dan umumnya berjumlah lima tingkat yang masing-masing memiliki fungsi sosial serta aturan adat berbeda.\n\nTingkat pertama paling bawah disebut Pagar Tenggalung (beranda terbuka tanpa dinding depan untuk menerima tamu umum atau tempat beristirahat). Tingkat kedua adalah Jogan (khusus tempat berkumpul anggota keluarga pria). Tingkat ketiga disebut Kekijing Ketiga (diperuntukkan bagi tamu undangan umum saat hajatan). Tingkat keempat adalah Kekijing Keempat (tempat duduk para tokoh masyarakat, sesepuh, dan kerabat dekat). Tingkat kelima yang paling tinggi disebut Gegajah (ruang paling terhormat bagi pemangku adat, penghulu, serta tempat pelaminan pengantin).',
+          'Ciri khas Rumah Limas adalah lantainya yang bertingkat dan disebut kekijing. Setiap tingkat memiliki fungsi sosial yang berkaitan dengan tata krama serta kedudukan orang yang berada di dalam rumah.\n\nBagian depan dikenal sebagai Pagar Tenggalung, kemudian terdapat Jogan, beberapa tingkat kekijing, dan bagian tertinggi yang disebut Gegajah. Ruang Gegajah merupakan bagian paling terhormat dan dapat digunakan untuk kegiatan adat serta tempat pelaminan.\n\nSusunan ruang tersebut memperlihatkan bagaimana masyarakat Palembang menerapkan nilai penghormatan kepada tamu, orang tua, dan tokoh masyarakat.',
         highlight:
-          'Sistem kekijing mencerminkan falsafah tata krama Wong Kito: penghormatan kepada tamu diatur berdasarkan usia, ketokohan, dan hubungan kekerabatan.',
+          'Kekijing menjadi simbol tata krama masyarakat Palembang karena penempatan tamu disesuaikan dengan kedudukan dan hubungan kekeluargaan.'
       },
       {
-        heading: 'Ornamen Simbar, Lawang Kipas & Ukiran Emas',
+        heading: 'Ornamen dan Ukiran Khas Palembang',
         content:
-          'Pada bagian puncak bubungan atap Rumah Limas terdapat hiasan ukiran mencuat ke atas yang disebut "simbar". Ornamen simbar biasanya berbentuk kuncup bunga melati (melambangkan kesucian dan kerukunan) serta tanduk kambing (melambangkan keberanian dan kewibawaan pemilik rumah). Jumlah simbar pada satu bubungan umumnya ganjil, seperti 3, 5, atau 7 buah.\n\nDi bagian fasad depan terdapat pintu utama berukuran besar yang disebut "lawang kipas". Daun pintu ini tidak dibuka ke samping, melainkan diangkat ke atas dan disangga dengan palang kayu sehingga membentuk kanopi peneduh sekaligus memperlancar sirkulasi angin. Seluruh sekat penyekat ruangan (disebut "krobongan" atau dinding pemisah kekijing) dihiasi ukiran motif flora Palembang berwarna merah marun dan prada emas.',
+          'Rumah Limas memiliki beragam hiasan yang memperlihatkan keterampilan seni ukir masyarakat Palembang. Salah satu ornamen yang dikenal adalah simbar, yaitu hiasan pada bagian bubungan atap yang memiliki bentuk dekoratif.\n\nBagian pintu, jendela, dan sekat ruangan juga dapat dihiasi ukiran bermotif tumbuhan serta pola dekoratif dengan warna merah dan emas. Warna-warna tersebut memberikan kesan mewah dan menjadi ciri estetika rumah tradisional Palembang.',
         highlight:
-          'Saat diadakan acara sedekah atau pernikahan besar, sekat-sekat kayu antar-kekijing dapat dilepas sehingga seluruh ruangan menyatu menjadi aula luas.',
+          'Ukiran dan perpaduan warna merah serta emas memperlihatkan pengaruh seni budaya Palembang dalam arsitektur Rumah Limas.'
       },
       {
-        heading: 'Ketangguhan Kayu Unglen & Tembesu',
+        heading: 'Material dan Konstruksi Bangunan',
         content:
-          'Rumah Limas dibangun menggunakan jenis kayu hutan Sumatera yang terkenal awet hingga ratusan tahun. Untuk tiang penyangga utama yang tertancap di tanah rawa basah, masyarakat memakai kayu unglen (kayu ulin Sumatera). Kayu unglen memiliki sifat unik: semakin sering terendam air rawa, seratnya justru semakin keras membatu dan anti-rayap.\n\nSementara itu, bagian lantai, dinding papan, dan kusen ukiran menggunakan kayu tembesu karena teksturnya halus, berwarna kuning keemasan, dan mudah dipahat. Untuk rangka atap yang ringan namun kuat, digunakan kayu merawan atau seru.',
+          'Rumah Limas tradisional umumnya menggunakan kayu sebagai bahan utama konstruksi. Pemilihan kayu disesuaikan dengan fungsi bagian bangunan, mulai dari tiang penyangga, lantai, dinding, hingga rangka atap.\n\nKonstruksi rumah panggung juga memungkinkan bagian bawah bangunan menjadi ruang terbuka. Penggunaan sambungan kayu tradisional menunjukkan keterampilan masyarakat dalam membangun hunian yang dapat bertahan dalam lingkungan tropis.',
         highlight:
-          'Konstruksi Rumah Limas menggabungkan sistem sambungan pasak dan purus kayu sehingga tetap kokoh menahan beban ratusan tamu saat upacara adat.',
+          'Penggunaan material kayu dan konstruksi panggung merupakan bagian penting dari karakter arsitektur tradisional Rumah Limas.'
       },
       {
-        heading: 'Pelestarian & Jejak pada Uang Rupiah',
+        heading: 'Pelestarian Rumah Limas',
         content:
-          'Nilai sejarah dan keindahan arsitektur Rumah Limas membuatnya diabadikan pada bagian belakang uang kertas pecahan Rp10.000 emisi tahun 2005 (berdampingan dengan potret Sultan Mahmud Badaruddin II di bagian depan). Pengabadian ini membuat Rumah Limas dikenal di seluruh penjuru Indonesia.\n\nHingga kini, beberapa Rumah Limas asli yang berusia lebih dari satu abad masih berdiri kokoh dan dapat dikunjungi masyarakat, antara lain Rumah Limas di kompleks Museum Negeri Sumatera Selatan (Museum Balaputradewa) Palembang, Rumah Limas Bayumi Wahab, serta kawasan cagar budaya Bukit Siguntang.',
+          'Rumah Limas menjadi salah satu identitas budaya masyarakat Sumatera Selatan. Keberadaannya dapat dilihat melalui bangunan bersejarah dan koleksi rumah tradisional yang dipelihara sebagai bagian dari warisan budaya.\n\nSalah satu contoh Rumah Limas yang dikenal masyarakat adalah bangunan yang berada di Museum Balaputradewa, Palembang. Rumah tradisional ini menjadi sarana untuk mengenalkan bentuk arsitektur, tata ruang, dan kehidupan masyarakat Palembang kepada generasi muda.',
         highlight:
-          'Rumah Limas di Museum Balaputradewa berasal dari daerah Uluan (Musi Banyuasin) yang dipindahkan secara utuh tanpa merusak struktur aslinya.',
-      },
+          'Pelestarian Rumah Limas penting untuk menjaga pengetahuan mengenai arsitektur dan nilai budaya masyarakat Palembang.'
+      }
     ],
     glossary: [
       {
         term: 'Kekijing',
-        meaning: 'Lantai bertingkat di dalam Rumah Limas (terdiri dari 5 tingkat: Pagar Tenggalung, Jogan, Kekijing Ketiga, Kekijing Keempat, dan Gegajah).',
-      },
-      {
-        term: 'Simbar',
-        meaning: 'Ornamen ukiran pada bubungan atap Rumah Limas berbentuk kuncup melati atau tanduk yang melambangkan kerukunan dan wibawa.',
-      },
-      {
-        term: 'Lawang Kipas',
-        meaning: 'Pintu utama Rumah Limas yang dibuka dengan cara diangkat ke atas sehingga berfungsi juga sebagai peneduh cahaya matahari.',
-      },
-      {
-        term: 'Kayu Unglen',
-        meaning: 'Sebutan lokal Sumatera Selatan untuk kayu ulin yang sangat keras dan semakin kuat apabila terendam air rawa.',
+        meaning:
+          'Tingkatan lantai pada Rumah Limas yang memiliki fungsi sosial dan adat.'
       },
       {
         term: 'Gegajah',
-        meaning: 'Tingkatan lantai kelima (paling tinggi dan terhormat) di dalam Rumah Limas yang digunakan untuk tamu agung dan pelaminan adat.',
+        meaning:
+          'Bagian tertinggi dan paling terhormat dalam susunan ruang Rumah Limas.'
       },
+      {
+        term: 'Simbar',
+        meaning:
+          'Hiasan dekoratif yang terdapat pada bagian bubungan atap Rumah Limas.'
+      },
+      {
+        term: 'Pagar Tenggalung',
+        meaning:
+          'Bagian depan Rumah Limas yang berfungsi sebagai area penerima tamu.'
+      }
     ],
     funFact:
-      'Rumah Limas pernah diabadikan pada uang kertas Rp10.000 emisi tahun 2005. Uniknya, dinding penyekat ruangan di dalamnya memakai sistem bongkar-pasang (knock-down) sehingga dalam hitungan menit seluruh rumah bisa berubah menjadi ruang pesta tanpa sekat!',
+      'Rumah Limas pernah ditampilkan pada bagian belakang uang kertas Rp10.000 emisi tahun 2005 sehingga menjadi salah satu bentuk arsitektur tradisional Palembang yang dikenal luas masyarakat Indonesia.',
     miniQuiz: {
-      question: 'Apa nama tingkatan lantai kelima yang paling tinggi dan terhormat di dalam Rumah Limas?',
-      options: ['Pagar Tenggalung', 'Gegajah', 'Jogan'],
+      question:
+        'Apa nama bagian tertinggi dan paling terhormat pada Rumah Limas?',
+      options: [
+        'Pagar Tenggalung',
+        'Gegajah',
+        'Jogan'
+      ],
       answerIndex: 1,
-      explanation: 'Tepat! Gegajah adalah tingkat kekijing kelima (tertinggi) yang dikhususkan bagi pemangku adat, tamu agung, dan pelaminan pengantin.',
+      explanation:
+        'Benar! Gegajah merupakan bagian tertinggi dan paling terhormat dalam susunan ruang Rumah Limas.'
     },
+    references: [
+      {
+        title: 'Arsitektur Rumah Limas Palembang Sebagai Warisan Budaya',
+        author: 'Agustia, Nirwana, dkk.',
+        year: 2023,
+        type: 'Jurnal ilmiah',
+        url: 'https://www.researchgate.net/publication/372876301_Arsitektur_Rumah_Limas_Palembang_Sebagai_Warisan_Budaya'
+      }
+    ]
   },
 
   'rumah-rakit': {
     readTime: '11 Menit Baca',
     xp: 100,
-    subtitle: 'Peradaban Maritim Terapung Tertua di Tepian Sungai Musi',
+    subtitle: 'Hunian Terapung Tradisional di Tepian Sungai Musi',
     chapters: [
       {
-        heading: 'Asal-Usul Hunian di Atas Air',
+        heading: 'Asal-Usul Rumah Rakit',
         content:
-          'Rumah Rakit merupakan salah satu bentuk hunian tertua di Palembang yang telah ada sejak zaman Kerajaan Sriwijaya dan berkembang pesat pada masa Kesultanan Palembang Darussalam. Sesuai namanya, rumah ini tidak berdiri di atas tanah, melainkan mengapung langsung di atas aliran Sungai Musi dan anak-anak sungainya.\n\nPada masa Kesultanan Palembang, terdapat aturan adat yang menetapkan bahwa tanah daratan di sekitar keraton diperuntukkan bagi sultan, keluarga bangsawan, dan penduduk asli Palembang. Sementara itu, para pedagang pendatang—seperti saudagar dari Tiongkok, Arab, Jawa, dan Melayu luar—diizinkan membangun hunian terapung di sepanjang tepian Sungai Musi.',
+          'Rumah Rakit merupakan salah satu bentuk hunian tradisional masyarakat Palembang yang dibangun di atas permukaan air Sungai Musi dan anak-anak sungainya. Keberadaan rumah ini berkaitan erat dengan kehidupan masyarakat yang menjadikan sungai sebagai jalur transportasi, perdagangan, dan tempat tinggal.\n\nRumah Rakit dahulu banyak ditemukan di kawasan tepian Sungai Musi. Selain menjadi tempat tinggal, beberapa bangunan juga dimanfaatkan sebagai tempat berdagang.',
         highlight:
-          'Rumah Rakit menjadi bukti nyata budaya maritim Palembang yang menjadikan sungai sebagai pusat kehidupan, bukan sekadar batas wilayah.',
+          'Rumah Rakit menunjukkan bahwa sungai memiliki peran penting dalam kehidupan sosial dan ekonomi masyarakat Palembang.'
       },
       {
-        heading: 'Sistem Pelampung Bambu & Kayu Gelam',
+        heading: 'Bentuk dan Konstruksi Rumah',
         content:
-          'Rahasia utama agar Rumah Rakit tetap mengapung stabil mengikuti pasang-surut air Sungai Musi terletak pada struktur bagian bawahnya. Badan rumah ditopang oleh rakitan puluhan batang bambu petung berdiameter besar (sekitar 15–20 cm) yang diikat berlapis-lapis bersama balok kayu gelam.\n\nKayu gelam dipilih karena merupakan kayu rawa endemik Sumatera Selatan yang tahan air dan tidak mudah membusuk. Untuk menghubungkan Rumah Rakit dengan daratan, digunakan jembatan titian papan kayu yang disebut "titian" atau perahu kecil sebagai alat penyeberangan.',
+          'Rumah Rakit memiliki konstruksi sederhana yang disesuaikan dengan kondisi lingkungan perairan. Bagian bawah bangunan menggunakan susunan bambu atau kayu sebagai pelampung agar rumah dapat mengapung.\n\nBangunannya umumnya menggunakan material kayu dengan bentuk atap sederhana. Konstruksi tersebut memungkinkan rumah mengikuti perubahan ketinggian permukaan air.',
         highlight:
-          'Setiap 3 hingga 5 tahun sekali, susunan bambu pelampung di bawah Rumah Rakit diganti dengan bambu baru melalui tradisi gotong royong warga sungai.',
+          'Sistem pelampung menjadi ciri utama yang membedakan Rumah Rakit dari rumah panggung tradisional lainnya.'
       },
       {
-        heading: 'Tiang Tambatan & Adaptasi Arus Sungai',
+        heading: 'Adaptasi terhadap Lingkungan Sungai',
         content:
-          'Karena Sungai Musi mengalami pasang-surut harian serta dilalui arus deras saat musim hujan, Rumah Rakit tidak dibiarkan bebas begitu saja. Pada keempat sudut rumah dipasang tiang pancang kayu ulin yang menancap ke dasar sungai, lalu badan rumah diikatkan ke tiang tersebut menggunakan tali rotan besar.\n\nIkatan tali rotan dibuat longgar vertikal sehingga rumah dapat naik-turun secara fleksibel mengikuti ketinggian permukaan air sungai tanpa terbawa arus ke hilir.',
+          'Kehidupan di atas air membuat masyarakat perlu menyesuaikan konstruksi rumah dengan arus dan perubahan permukaan Sungai Musi. Rumah Rakit biasanya ditambatkan pada tiang agar tidak terbawa arus.\n\nUntuk menghubungkan rumah dengan daratan, digunakan titian kayu atau perahu sebagai sarana berpindah tempat.',
         highlight:
-          'Struktur atap Rumah Rakit umumnya berbentuk pelana sederhana (atap kajang atau genteng ringan) agar beban keseluruhan bangunan tidak terlalu berat.',
+          'Konstruksi Rumah Rakit memperlihatkan bentuk adaptasi masyarakat terhadap kondisi perairan Sungai Musi.'
       },
       {
-        heading: 'Sentra Niaga & Pasar Terapung Tempo Dulu',
+        heading: 'Fungsi Sosial dan Ekonomi',
         content:
-          'Pada abad ke-18 hingga pertengahan abad ke-20, deretan Rumah Rakit di kawasan 3-4 Ulu, 7 Ulu, dan Sekanak berfungsi ganda sebagai rumah tinggal sekaligus toko terapung. Para petani dari daerah pedalaman (Uluan) mendayung perahu membawa kopi, lada, rotan, ikan, dan buah-buahan untuk dibarter atau dijual langsung di beranda Rumah Rakit.\n\nPerahu-perahu kecil tradisional Palembang seperti "perahu ketek" dan "perahu kajang" bersandar langsung di depan pintu Rumah Rakit sehingga transaksi perdagangan berlangsung langsung dari atas air.',
+          'Rumah Rakit tidak hanya berfungsi sebagai tempat tinggal, tetapi juga menjadi bagian dari aktivitas perdagangan masyarakat sungai. Posisi rumah yang berada di atas air memudahkan interaksi dengan perahu-perahu yang melintas.\n\nAktivitas tersebut memperlihatkan hubungan erat antara permukiman, transportasi air, dan perdagangan tradisional di Palembang.',
         highlight:
-          'Rumah Rakit menciptakan ekosistem ekonomi air yang dinamis jauh sebelum jalan raya darat dibangun di Palembang.',
+          'Rumah Rakit pernah menjadi bagian dari kehidupan perdagangan yang berkembang di sepanjang Sungai Musi.'
       },
       {
-        heading: 'Pelestarian Cagar Budaya Sungai Musi',
+        heading: 'Pelestarian Rumah Rakit',
         content:
-          'Seiring perkembangan pembangunan daratan dan jembatan, jumlah Rumah Rakit di Palembang berkurang drastis dibanding masa lampau. Pemerintah Kota Palembang bersama komunitas pegiat sejarah kini melestarikan beberapa unit Rumah Rakit asli sebagai cagar budaya dan destinasi wisata edukasi.\n\nPengunjung dapat melihat langsung keunikan arsitektur Rumah Rakit yang terawat di kawasan 3-4 Ulu, Kampung Kapitan, serta sekitar tepian Sungai Musi dekat Jembatan Ampera.',
+          'Perkembangan permukiman daratan dan pembangunan infrastruktur menyebabkan keberadaan Rumah Rakit semakin berkurang. Meskipun demikian, rumah ini tetap menjadi bagian penting dari sejarah arsitektur dan budaya sungai Palembang.\n\nPelestarian Rumah Rakit diperlukan untuk mengenalkan kembali hubungan masyarakat Palembang dengan Sungai Musi kepada generasi muda.',
         highlight:
-          'Melestarikan Rumah Rakit berarti menjaga ingatan kolektif bahwa Palembang pernah dijuluki "Venesia dari Timur" oleh penjelajah Eropa.',
-      },
+          'Rumah Rakit merupakan salah satu warisan arsitektur yang menggambarkan identitas Palembang sebagai kota sungai.'
+      }
     ],
     glossary: [
       {
-        term: 'Kayu Gelam',
-        meaning: 'Pohon rawa khas Sumatera Selatan yang batangnya sangat tahan rendaman air dan digunakan sebagai rangka bawah Rumah Rakit.',
+        term: 'Rumah Rakit',
+        meaning: 'Rumah tradisional yang dibangun mengapung di atas permukaan sungai.'
       },
       {
-        term: 'Bambu Petung',
-        meaning: 'Jenis bambu berukuran besar dan berdinding tebal yang diikat berlapis sebagai pelampung utama Rumah Rakit.',
-      },
-      {
-        term: 'Perahu Kajang',
-        meaning: 'Perahu kayu beratap anyaman daun nipah yang digunakan masyarakat Uluan untuk berdagang ke Rumah Rakit di Palembang.',
+        term: 'Pelampung',
+        meaning: 'Susunan bahan yang membantu bangunan tetap mengapung di atas air.'
       },
       {
         term: 'Titian',
-        meaning: 'Jembatan papan kayu sempit yang menghubungkan tepi daratan Sungai Musi dengan beranda Rumah Rakit.',
+        meaning: 'Jembatan kayu yang menghubungkan rumah dengan daratan.'
       },
+      {
+        term: 'Sungai Musi',
+        meaning: 'Sungai utama yang memiliki peran penting dalam kehidupan masyarakat Palembang.'
+      }
     ],
     funFact:
-      'Jika pemilik Rumah Rakit zaman dahulu ingin pindah tempat tinggal atau mendekat ke kerabat di seberang sungai, mereka cukup melepas ikatan rotan pada tiang pancang lalu menarik seluruh rumahnya menggunakan beberapa perahu dayung!',
+      'Rumah Rakit dapat mengikuti perubahan tinggi permukaan air sungai karena bangunannya mengapung dan ditambatkan pada tiang.',
     miniQuiz: {
-      question: 'Mengapa ikatan tali rotan antara Rumah Rakit dan tiang pancang dibuat longgar secara vertikal?',
-      options: ['Agar rumah bisa bergerak naik-turun mengikuti pasang-surut air sungai', 'Agar rumah mudah berputar arah', 'Karena tali rotan cepat memendek'],
-      answerIndex: 0,
-      explanation: 'Benar! Ikatan vertikal yang fleksibel membuat Rumah Rakit dapat naik dan turun mengikuti pasang-surut air Sungai Musi tanpa hanyut.',
+      question: 'Apa ciri utama konstruksi Rumah Rakit?',
+      options: [
+        'Dibangun di atas batu umpak',
+        'Mengapung di atas permukaan air',
+        'Memiliki lantai bertingkat'
+      ],
+      answerIndex: 1,
+      explanation:
+        'Benar! Rumah Rakit dibangun mengapung di atas air menggunakan susunan pelampung.'
     },
+    references: [
+      {
+        title: 'Strategi Adaptasi Model Rumah Panggung Permukiman Tepi Sungai Musi Palembang',
+        author: 'Wicaksono, Siswanto, Anwar, & Kusdiwanggo',
+        year: 2020,
+        type: 'Jurnal ilmiah',
+        url: 'https://doi.org/10.32315/jlbi.9.1.8'
+      }
+    ]
   },
 
   'rumah-ulu': {
     readTime: '12 Menit Baca',
     xp: 100,
-    subtitle: 'Arsitektur Vernakular Tahan Gempa dari Dataran Tinggi Besemah',
+    subtitle: 'Rumah Panggung Tradisional Masyarakat Uluan',
     chapters: [
       {
-        heading: 'Peradaban Masyarakat Uluan Sumatera Selatan',
+        heading: 'Asal-Usul Rumah Ulu',
         content:
-          'Masyarakat Sumatera Selatan secara geografis dan kultural mengenal pembagian wilayah "Iliran" (kawasan hilir pesisir Palembang) dan "Uluan" (kawasan hulu di dataran tinggi Bukit Barisan seperti Pagar Alam, Lahat, Muara Enim, dan Ogan Komering Ulu). Di wilayah Uluan inilah berkembang arsitektur tradisional yang disebut Rumah Ulu.\n\nRumah Ulu dirancang khusus untuk beradaptasi dengan iklim pegunungan yang sejuk, curah hujan tinggi, kontur tanah berbukit, serta aktivitas gempa tektonik di sepanjang jalur Bukit Barisan.',
+          'Rumah Ulu merupakan rumah tradisional yang berkembang di wilayah Uluan Sumatera Selatan, terutama kawasan dataran tinggi seperti Pagar Alam dan Lahat. Rumah ini mencerminkan kehidupan masyarakat pedalaman yang menyesuaikan bentuk hunian dengan kondisi alam sekitarnya.\n\nLingkungan berbukit, curah hujan, serta kondisi tanah menjadi pertimbangan dalam pembangunan rumah tradisional tersebut.',
         highlight:
-          'Rumah Ulu merupakan mahakarya rekayasa kayu tradisional masyarakat Besemah dan Ogan yang terbukti tahan gempa ratusan tahun.',
+          'Rumah Ulu memperlihatkan hubungan antara kondisi geografis wilayah pedalaman dan perkembangan arsitektur tradisional.'
       },
       {
-        heading: 'Sistem Pasak Tanpa Paku & Batu Umpak',
+        heading: 'Konstruksi Rumah Panggung',
         content:
-          'Keunggulan konstruksi Rumah Ulu terletak pada teknik sambungan kayunya yang 100% menggunakan sistem pasak, baji, dan tanggam (lubang-tonjolan pengunci) tanpa menggunakan paku besi sama sekali. Ketika terjadi gempa bumi, sambungan pasak kayu tersebut bergeser secara elastis menyerap energi getaran sehingga bangunan tidak patah atau roboh.\n\nSelain itu, tiang-tiang penyangga utama Rumah Ulu berdiameter 25–35 cm tidak ditanam ke dalam tanah, melainkan diletakkan di atas batu sungai datar yang disebut "batu umpak". Batu umpak mencegah kelembapan tanah meresap ke dalam kayu sekaligus menjadi peredam getaran alami.',
+          'Rumah Ulu dibangun dengan bentuk rumah panggung yang menggunakan tiang-tiang kayu sebagai penyangga bangunan. Pada beberapa rumah tradisional, tiang diletakkan di atas batu landasan yang dikenal sebagai batu umpak.\n\nKonstruksi ini membantu memisahkan bangunan dari permukaan tanah serta mengurangi kontak langsung kayu dengan kelembapan.',
         highlight:
-          'Kombinasi batu umpak dan sambungan pasak menjadikan Rumah Ulu sebagai struktur fleksibel yang sangat tangguh menghadapi gempa.',
+          'Penggunaan tiang dan batu umpak merupakan salah satu karakter konstruksi Rumah Ulu.'
       },
       {
-        heading: 'Tata Ruang: Garang, Ruang Tengah & Pagu',
+        heading: 'Sistem Sambungan Kayu',
         content:
-          'Rumah Ulu memiliki denah berbentuk persegi atau persegi panjang dengan pembagian ruang yang fungsional. Di bagian depan atau samping terdapat "garang", yaitu beranda terbuka tempat menerima tamu sehari-hari, mengeringkan hasil kebun, atau bersantai sore.\n\nMasuk ke bagian dalam terdapat ruang utama tanpa banyak sekat yang digunakan untuk berkumpul keluarga dan musyawarah adat, serta kamar tidur ("bilik") di sisi belakang. Di bagian atas plafon di bawah atap terdapat loteng luas bernama "pagu" yang berfungsi menyimpan pusaka keluarga, persediaan padi, dan peralatan upacara.',
+          'Pembangunan Rumah Ulu memanfaatkan keterampilan pertukangan kayu tradisional. Bagian-bagian bangunan dirangkai menggunakan teknik sambungan kayu, seperti pasak dan tanggam.\n\nTeknik tersebut memungkinkan bagian bangunan saling terhubung tanpa sepenuhnya bergantung pada paku logam. Sambungan kayu juga memudahkan proses perawatan dan perbaikan bangunan.',
         highlight:
-          'Tangga masuk menuju Rumah Ulu selalu memiliki jumlah anak tangga ganjil (seperti 5, 7, atau 9) yang melambangkan harapan keberuntungan.',
+          'Teknik sambungan kayu menunjukkan kemampuan masyarakat tradisional dalam mengolah material lokal.'
       },
       {
-        heading: 'Atap Pelana Lintang & Ukiran Khas Besemah',
+        heading: 'Tata Ruang dan Kehidupan Keluarga',
         content:
-          'Atap Rumah Ulu berbentuk pelana melintang dengan kemiringan tajam serta bagian ujung atap yang sedikit menjorok ke depan untuk melindungi dinding papan dari tampias hujan pegunungan. Dahulu atapnya menggunakan ijuk pohon enau yang tahan hingga puluhan tahun sebelum diganti genteng atau seng.\n\nPada balok lintang luar dan dinding papan depan sering dipahat ukiran relief bermotif sulur pakis, bunga matahari, serta pola geometris khas Besemah yang diwarnai dengan pigmen alami hitam, merah tanah, dan putih kapur.',
+          'Rumah Ulu memiliki ruang-ruang yang digunakan untuk menunjang kehidupan sehari-hari. Bagian depan dapat berupa garang atau beranda, sedangkan bagian dalam digunakan untuk berkumpul dan beristirahat bersama keluarga.\n\nPada beberapa rumah terdapat ruang loteng yang disebut pagu. Bagian ini dapat dimanfaatkan untuk menyimpan barang maupun hasil panen.',
         highlight:
-          'Kolong Rumah Ulu setinggi 1,5 hingga 2 meter dimanfaatkan sebagai tempat menyimpan kayu bakar kering dan hasil panen kopi.',
+          'Pembagian ruang Rumah Ulu mencerminkan kehidupan keluarga dan aktivitas masyarakat pedalaman.'
       },
       {
-        heading: 'Usia Ratusan Tahun & Pelestarian',
+        heading: 'Pelestarian Rumah Ulu',
         content:
-          'Hingga hari ini, puluhan unit Rumah Ulu asli yang berusia antara 100 hingga 250 tahun masih berdiri kokoh dan dihuni oleh keturunan pemilik pertamanya di Dusun Pelang Kenidai (Pagar Alam), Kabupaten Lahat, dan Semende.\n\nRumah Ulu tidak hanya dipandang sebagai tempat tinggal, melainkan simbol ikatan kekeluargaan ("jurai") yang wajib dijaga bersama oleh seluruh anggota keluarga besar.',
+          'Rumah Ulu merupakan salah satu peninggalan arsitektur tradisional Sumatera Selatan yang masih dapat ditemukan di sejumlah wilayah pedalaman. Bangunan tersebut menyimpan pengetahuan mengenai teknik konstruksi, pemanfaatan kayu, dan kehidupan masyarakat setempat.\n\nPelestariannya penting agar generasi berikutnya dapat mengenal bentuk rumah tradisional serta nilai budaya masyarakat Uluan.',
         highlight:
-          'Dalam adat Besemah dan Semende, Rumah Ulu pusaka biasanya diwariskan kepada anak perempuan tertua ("tunggu tubang") yang bertugas merawat rumah dan keluarga.',
-      },
+          'Rumah Ulu menjadi bagian dari identitas budaya masyarakat pedalaman Sumatera Selatan.'
+      }
     ],
     glossary: [
       {
+        term: 'Uluan',
+        meaning: 'Wilayah hulu atau pedalaman Sumatera Selatan.'
+      },
+      {
         term: 'Batu Umpak',
-        meaning: 'Batu alam keras yang diletakkan di atas permukaan tanah sebagai landasan tiang kayu Rumah Ulu agar tidak lapuk dan tahan gempa.',
+        meaning: 'Batu yang digunakan sebagai landasan tiang bangunan.'
       },
       {
         term: 'Pagu',
-        meaning: 'Ruang loteng di bawah atap Rumah Ulu yang berfungsi menyimpan benda pusaka keluarga dan cadangan bahan pangan.',
+        meaning: 'Bagian loteng rumah yang dapat digunakan untuk menyimpan barang.'
       },
       {
-        term: 'Tunggu Tubang',
-        meaning: 'Tradisi adat Semende dan Besemah di mana anak perempuan tertua diberi amanah menjaga rumah pusaka beserta harta keluarga.',
-      },
-      {
-        term: 'Tanggam & Pasak',
-        meaning: 'Teknik penguncian sambungan kayu tradisional menggunakan lubang, tonjolan, dan pasak kayu tanpa memakai paku besi.',
-      },
+        term: 'Garang',
+        meaning: 'Beranda atau ruang terbuka pada rumah tradisional.'
+      }
     ],
     funFact:
-      'Ketika gempa besar mengguncang wilayah Sumatera Selatan bagian barat, banyak bangunan tembok modern mengalami retak parah, sementara Rumah Ulu berusia lebih dari 150 tahun tetap berdiri utuh berkat sistem batu umpak dan pasak kayunya!',
+      'Rumah Ulu memanfaatkan teknik sambungan kayu tradisional sehingga bagian-bagian bangunannya dapat dirangkai tanpa sepenuhnya menggunakan paku besi.',
     miniQuiz: {
-      question: 'Apa fungsi utama ruangan loteng bernama "pagu" di bagian atas Rumah Ulu?',
-      options: ['Tempat menerima tamu umum', 'Tempat menyimpan pusaka keluarga dan persediaan padi', 'Dapur tempat memasak sehari-hari'],
-      answerIndex: 1,
-      explanation: 'Tepat! Pagu adalah ruang loteng di bawah atap Rumah Ulu yang digunakan untuk menyimpan pusaka keluarga serta cadangan hasil panen.',
+      question: 'Apa fungsi batu umpak pada Rumah Ulu?',
+      options: [
+        'Sebagai landasan tiang rumah',
+        'Sebagai hiasan atap',
+        'Sebagai pembatas ruangan'
+      ],
+      answerIndex: 0,
+      explanation:
+        'Benar! Batu umpak menjadi landasan tiang agar kayu tidak bersentuhan langsung dengan tanah.'
     },
+    references: [
+      {
+        title: 'Pengembangan Buku Pop Up Pengenalan Rumah Ulu',
+        author: 'Karmini dkk.',
+        year: 2025,
+        type: 'Jurnal ilmiah',
+        url: 'https://ejournal.lapad.id/visart/article/download/1266/937/9835'
+      }
+    ]
   },
 
   'rumah-gudang': {
     readTime: '10 Menit Baca',
     xp: 100,
-    subtitle: 'Hunian Panggung Memanjang dengan Atap Pelana Klasik Palembang',
+    subtitle: 'Hunian Panggung Memanjang dengan Atap Pelana',
     chapters: [
       {
-        heading: 'Asal Penamaan & Karakteristik Bentuk',
+        heading: 'Asal-Usul dan Karakteristik Rumah Gudang',
         content:
-          'Rumah Gudang merupakan salah satu jenis rumah tradisional Palembang yang banyak ditemukan di kawasan perkampungan lama di bagian Iliran (hilir Sungai Musi), seperti kawasan 13 Ulu, 14 Ulu, Seberang Ulu, hingga Gandus.\n\nMeskipun bernama "Rumah Gudang", bangunan ini bukanlah tempat penyimpanan barang dagangan. Penamaan tersebut lahir karena bentuk denahnya yang memanjang lurus dari depan ke belakang menyerupai bangunan gudang, dipadukan dengan atap berbentuk pelana kuda sederhana tanpa lekukan bertingkat seperti Rumah Limas.',
+          'Rumah Gudang merupakan salah satu bentuk rumah tradisional yang dikenal dalam arsitektur masyarakat Palembang. Rumah ini memiliki bentuk bangunan memanjang dengan susunan ruang dari bagian depan hingga belakang.\n\nNama Rumah Gudang berkaitan dengan bentuk bangunannya yang menyerupai bangunan memanjang. Rumah ini merupakan salah satu variasi hunian tradisional selain Rumah Limas.',
         highlight:
-          'Kesederhanaan bentuk atap pelana membuat biaya dan waktu pembangunan Rumah Gudang lebih efisien tanpa mengurangi keanggunan arsitektur kayu Palembang.',
+          'Bentuk bangunan yang memanjang menjadi salah satu ciri visual Rumah Gudang.'
       },
       {
-        heading: 'Lantai Rata & Tiga Zona Ruang Utama',
+        heading: 'Bentuk Atap dan Konstruksi',
         content:
-          'Perbedaan paling mendasar antara Rumah Gudang dan Rumah Limas terletak pada permukaan lantainya. Jika Rumah Limas memiliki lantai berundak (kekijing), seluruh lantai di dalam Rumah Gudang dibuat rata dari depan hingga ke belakang.\n\nTata ruangnya terbagi menjadi tiga zona berurutan: bagian depan berupa garang (teras) dan ruang tamu terbuka untuk menerima tetangga; bagian tengah berupa ruang keluarga luas dan kamar-kamar tidur berjajar di sisi kanan-kiri; serta bagian paling belakang berupa "pawon" (dapur) dan ruang makan.',
+          'Salah satu ciri Rumah Gudang adalah penggunaan atap berbentuk pelana. Atap tersebut terdiri atas dua bidang miring yang bertemu pada bagian bubungan.\n\nBangunan umumnya menggunakan konstruksi rumah panggung dengan material kayu sebagai bahan utama. Bentuk atap yang sederhana memberikan tampilan berbeda dari atap Rumah Limas.',
         highlight:
-          'Ketinggian lantai yang rata menjadikan Rumah Gudang sangat nyaman dihuni oleh anak-anak dan lansia dalam keluarga besar.',
+          'Atap pelana menjadi salah satu pembeda bentuk Rumah Gudang dengan Rumah Limas.'
       },
       {
-        heading: 'Sirkulasi Udara & Jendela Jeruji Tinggi',
+        heading: 'Tata Ruang Rumah Gudang',
         content:
-          'Sebagai hunian di daerah beriklim tropis lembap, Rumah Gudang dirancang dengan perhitungan sirkulasi udara yang sangat baik. Pada dinding samping dan depan dipasang deretan jendela kayu berukuran tinggi yang dilengkapi jeruji kayu bubut sebagai pengaman sekaligus jalur masuk angin.\n\nDi atas setiap daun pintu dan jendela terdapat lubang ventilasi berukir yang disebut "angin-angin" atau jalusi, memastikan udara panas di dalam rumah terus terdorong keluar secara alami.',
+          'Rumah Gudang memiliki susunan ruang yang memanjang dari depan ke belakang. Bagian depan biasanya dimanfaatkan sebagai teras atau tempat menerima tamu.\n\nBagian tengah digunakan sebagai ruang keluarga dan kamar tidur, sedangkan bagian belakang dapat difungsikan sebagai dapur atau tempat kegiatan rumah tangga.',
         highlight:
-          'Rangka plafon yang tinggi serta bukaan jendela di kedua sisi menciptakan aliran udara silang (cross ventilation) yang sejuk sepanjang hari.',
+          'Susunan ruang memanjang membuat aktivitas keluarga terbagi berdasarkan fungsi masing-masing bagian rumah.'
       },
       {
-        heading: 'Pagar Kisi-Kisi Kolong & Material Kayu',
+        heading: 'Material dan Bukaan Bangunan',
         content:
-          'Sama seperti rumah tradisional Palembang lainnya, Rumah Gudang berdiri di atas tiang panggung kayu unglen setinggi sekitar 1,5 hingga 2 meter. Ciri visual yang kerap dijumpai pada Rumah Gudang adalah bagian kolong bawahnya yang ditutup rapi menggunakan pagar kisi-kisi kayu vertikal.\n\nPagar kisi-kisi ini menjaga kebersihan area kolong dari hewan liar, memberi kesan bangunan yang kokoh menyatu dengan tanah, sekaligus tetap membiarkan air pasang rawa mengalir bebas di bawah lantai rumah.',
+          'Material kayu menjadi bagian penting dalam pembangunan Rumah Gudang. Kayu digunakan untuk membuat tiang, lantai, dinding, pintu, serta jendela.\n\nBukaan berupa jendela dan ventilasi membantu pertukaran udara di dalam rumah. Hal tersebut menjadi bentuk penyesuaian arsitektur tradisional terhadap iklim tropis.',
         highlight:
-          'Dinding dan lantai Rumah Gudang umumnya memakai papan kayu tembesu atau meranti merah yang disusun rapat dengan sambungan lidah-alur.',
+          'Penggunaan jendela dan ventilasi membantu menjaga kenyamanan udara di dalam bangunan.'
       },
       {
-        heading: 'Peran Sosial dalam Masyarakat Perkampungan',
+        heading: 'Peran Rumah Gudang dalam Budaya Palembang',
         content:
-          'Dalam kehidupan masyarakat Palembang tempo dulu, Rumah Gudang menjadi hunian utama kalangan saudagar menengah, pengrajin songket, dan keluarga besar masyarakat pesisir. Bentuknya yang memanjang memungkinkan penambahan ruangan baru di bagian belakang apabila ada anggota keluarga yang baru menikah.\n\nHingga kini, Rumah Gudang masih banyak dijumpai di lorong-lorong perkampungan tua Palembang dan tetap difungsikan sebagai rumah tinggal yang hangat.',
+          'Rumah Gudang menjadi bagian dari keragaman bentuk hunian tradisional masyarakat Palembang. Keberadaannya memperlihatkan bahwa arsitektur tradisional tidak hanya memiliki satu bentuk, tetapi berkembang sesuai kebutuhan dan kemampuan masyarakat.\n\nPengenalan Rumah Gudang penting untuk memahami keragaman warisan bangunan tradisional Sumatera Selatan.',
         highlight:
-          'Fleksibilitas perluasan ke arah belakang membuat Rumah Gudang dijuluki sebagai arsitektur keluarga yang tumbuh bersama generasi.',
-      },
+          'Rumah Gudang memperkaya keberagaman arsitektur tradisional yang berkembang di Palembang.'
+      }
     ],
     glossary: [
       {
         term: 'Atap Pelana',
-        meaning: 'Bentuk atap rumah yang terdiri dari dua bidang miring bertemu pada satu garis bubungan lurus di tengah menyerupai pelana kuda.',
+        meaning: 'Atap yang terdiri atas dua bidang miring dan bertemu pada satu bubungan.'
       },
       {
-        term: 'Angin-Angin',
-        meaning: 'Ventilasi udara berukir di atas kusen pintu dan jendela rumah tradisional Palembang untuk memperlancar sirkulasi udara.',
+        term: 'Rumah Panggung',
+        meaning: 'Rumah yang lantainya ditinggikan menggunakan tiang penyangga.'
       },
       {
-        term: 'Kisi-Kisi Kolong',
-        meaning: 'Pagar berjeruji kayu di sekeliling bagian bawah rumah panggung yang menjaga kerapian kolong tanpa menghambat aliran air pasang.',
+        term: 'Ventilasi',
+        meaning: 'Bukaan yang membantu pertukaran udara di dalam bangunan.'
       },
       {
-        term: 'Pawon',
-        meaning: 'Area dapur di bagian paling belakang rumah tradisional Palembang yang digunakan untuk memasak dan menyimpan peralatan dapur.',
-      },
+        term: 'Bubungan',
+        meaning: 'Bagian puncak tempat bertemunya dua bidang atap.'
+      }
     ],
     funFact:
-      'Berbeda dari Rumah Limas yang lantainya berundak-undak (kekijing), seluruh lantai Rumah Gudang dibuat rata sehingga sangat mudah dikenali dari luar maupun dari susunan ruang dalamnya!',
+      'Bentuk Rumah Gudang yang memanjang dan beratap pelana membuatnya mudah dibedakan dari Rumah Limas yang memiliki susunan lantai bertingkat.',
     miniQuiz: {
-      question: 'Apa perbedaan paling utama antara tata lantai Rumah Gudang dan Rumah Limas?',
-      options: ['Lantai Rumah Gudang dibuat rata dari depan ke belakang, sedangkan Rumah Limas bertingkat', 'Rumah Gudang dibangun langsung di atas tanah tanpa tiang', 'Rumah Gudang tidak memiliki ruang dapur'],
+      question: 'Apa bentuk atap yang menjadi ciri Rumah Gudang?',
+      options: [
+        'Atap pelana',
+        'Atap kubah',
+        'Atap limas bertingkat'
+      ],
       answerIndex: 0,
-      explanation: 'Benar! Berbeda dengan Rumah Limas yang memiliki lantai berundak (kekijing), seluruh permukaan lantai Rumah Gudang dibuat rata.',
+      explanation:
+        'Benar! Rumah Gudang dikenal dengan penggunaan atap berbentuk pelana.'
     },
+    references: [
+      {
+        title: 'Arsitektur Rumah Gudang di Kawasan Kampung Songket Palembang',
+        author: 'Satria, Gharata, & Widya',
+        year: 2022,
+        type: 'Jurnal ilmiah',
+        url: 'https://www.semanticscholar.org/paper/ARSITEKTUR-RUMAH-GUDANG-DI-KAWASAN-KAMPUNG-SONGKET-Satria-Gharata/346c59565b8e411fa3cce2f954f99106547d89b4'
+      }
+    ]
   },
 
   'rumah-bari': {
     readTime: '10 Menit Baca',
     xp: 100,
-    subtitle: 'Rumah Pusaka Tua Penuh Ukiran Lak & Filosofi Wong Kito',
+    subtitle: 'Rumah Pusaka dan Warisan Budaya Masyarakat Palembang',
     chapters: [
       {
-        heading: 'Arti Kata "Bari" dalam Budaya Palembang',
+        heading: 'Pengertian Rumah Bari',
         content:
-          'Dalam kosakata bahasa Palembang asli maupun dialek Ogan-Komering, kata "bari" berarti lama, kuno, tua, atau peninggalan zaman dahulu. Oleh karena itu, sebutan "Rumah Bari" merujuk pada rumah panggung tradisional warisan leluhur yang masih mempertahankan keaslian bahan, bentuk, serta seni ukir klasiknya.\n\nRumah Bari umumnya berusia di atas satu abad dan menjadi pusat berkumpulnya kerabat besar ("sanak dulur") dari satu garis keturunan.',
+          'Istilah Bari dalam masyarakat Palembang dikenal dengan makna lama atau dahulu. Sebutan Rumah Bari berkaitan dengan rumah tradisional peninggalan leluhur yang diwariskan dari generasi ke generasi.\n\nRumah Bari memperlihatkan nilai penting rumah sebagai tempat tinggal sekaligus bagian dari identitas dan sejarah keluarga.',
         highlight:
-          'Bagi masyarakat Sumatera Selatan, merawat Rumah Bari adalah bentuk bakti dan penghormatan terhadap sejarah keluarga besar.',
+          'Rumah Bari menggambarkan hubungan antara hunian tradisional, sejarah keluarga, dan warisan budaya.'
       },
       {
-        heading: 'Papan Kayu Lebar & Konstruksi Klasik',
+        heading: 'Bentuk dan Konstruksi Bangunan',
         content:
-          'Salah satu penanda keaslian Rumah Bari adalah penggunaan papan-papan kayu tembesu dan unglen berukuran sangat lebar (mencapai 40 hingga 50 sentimeter per lembar) yang dibelah langsung dari batang pohon raksasa hutan Sumatera masa lampau.\n\nPapan dinding dan lantainya begitu tebal dan padat sehingga suara langkah kaki di atasnya terasa mantap dan tidak berderit. Beberapa Rumah Bari mengadopsi bentuk atap limas, sementara sebagian lainnya memadukan atap limas dan gudang.',
+          'Rumah Bari memiliki bentuk bangunan tradisional berbahan kayu. Beberapa rumah yang disebut Rumah Bari memiliki bentuk atap limas atau perpaduan bentuk arsitektur tradisional Palembang lainnya.\n\nKonstruksi kayu dan bentuk rumah panggung menjadi bagian dari karakter bangunan yang diwariskan dalam kehidupan masyarakat.',
         highlight:
-          'Kualitas kayu tua pada Rumah Bari membuatnya tetap kokoh dan mengilap alami meski telah melewati pergantian beberapa generasi.',
+          'Rumah Bari tidak selalu memiliki satu bentuk atap tertentu karena istilah ini juga berkaitan dengan rumah lama atau rumah warisan.'
       },
       {
-        heading: 'Seni Ukiran Lak Merah & Prada Emas',
+        heading: 'Ukiran dan Ragam Hias',
         content:
-          'Daya tarik estetika Rumah Bari terletak pada kekayaan ukiran kayu yang menghiasi penyekat ruang tengah, kusen pintu, serta bingkai ventilasi. Ukiran khas Palembang ini dipengaruhi oleh seni kerajinan "lak" (lacquerware) yang memadukan warna dasar merah marun (kesumba) dengan lapisan tinta emas (prada).\n\nMotif ukiran yang paling sering dipahat meliputi bunga teratai (simbol kesucian dan ketenangan jiwa), bunga melati (simbol ketulusan), sulur daun pakis (simbol pertumbuhan hidup yang berkesinambungan), serta kaligrafi Arab berukir.',
+          'Rumah tradisional Palembang dikenal memiliki seni ukir yang menghiasi bagian pintu, jendela, sekat, dan elemen bangunan lainnya. Ragam hias tersebut umumnya menggunakan motif tumbuhan dan bentuk dekoratif.\n\nWarna merah dan emas juga dikenal dalam seni hias tradisional Palembang. Perpaduan tersebut memperlihatkan kekayaan seni dan keterampilan pengrajin lokal.',
         highlight:
-          'Perpaduan warna merah marun dan emas pada ukiran Rumah Bari juga selaras dengan warna kebesaran kain Songket Palembang.',
+          'Ragam ukiran dan warna merah serta emas menjadi bagian dari identitas estetika budaya Palembang.'
       },
       {
-        heading: 'Pusat Musyawarah & Tradisi Sedekah',
+        heading: 'Fungsi Sosial dan Tradisi Keluarga',
         content:
-          'Dalam struktur kehidupan sosial masyarakat Palembang dan Ogan Ilir, Rumah Bari berfungsi sebagai "rumah tuo" atau pusat kegiatan adat keluarga. Di ruang tengah Rumah Bari inilah diadakan musyawarah marga, prosesi lamaran adat ("madik" dan "meminang"), khataman Al-Qur’an, hingga tradisi makan bersama "ngobeng".\n\nTradisi ngobeng adalah tata cara menyantap hidangan secara duduk bersila melingkar dalam kelompok kecil berisi 6 hingga 8 orang di atas hamparan tikar purun atau permadani.',
+          'Rumah warisan memiliki peran penting sebagai tempat berkumpul anggota keluarga besar. Berbagai kegiatan keluarga dan adat dapat dilaksanakan di dalam rumah, seperti pertemuan keluarga, musyawarah, dan perayaan tertentu.\n\nTradisi makan bersama juga menjadi salah satu bentuk kegiatan sosial yang mempererat hubungan antarkerabat dalam masyarakat Palembang.',
         highlight:
-          'Ruang tengah Rumah Bari menjadi perekat silaturahmi lintas generasi saat hari raya Idulfitri dan upacara adat keluarga.',
+          'Rumah warisan tidak hanya berfungsi sebagai tempat tinggal, tetapi juga menjadi ruang untuk menjaga hubungan kekeluargaan.'
       },
       {
-        heading: 'Pelestarian Rumah Bari di Sumatera Selatan',
+        heading: 'Pelestarian Rumah Bari',
         content:
-          'Saat ini, beberapa Rumah Bari bersejarah telah ditetapkan sebagai bangunan cagar budaya oleh pemerintah daerah, di antaranya kawasan Rumah Bari di Kelurahan 30 Ilir, kawasan Tangga Buntung Palembang, serta desa-desa tua di Kabupaten Ogan Ilir dan Ogan Komering Ilir.\n\nPelestarian Rumah Bari turut menghidupkan kembali profesi pengrajin ukir kayu tradisional khas Palembang yang diwariskan kepada generasi muda.',
+          'Keberadaan rumah-rumah tradisional lama perlu dijaga karena menyimpan pengetahuan tentang arsitektur, seni ukir, serta kehidupan masyarakat pada masa lampau.\n\nPelestarian dapat dilakukan melalui perawatan bangunan, dokumentasi sejarah keluarga, dan pengenalan warisan arsitektur kepada generasi muda.',
         highlight:
-          'Keberadaan Rumah Bari menjaga kelestarian dua warisan sekaligus: arsitektur kayu tradisional dan seni ukir lak Palembang.',
-      },
+          'Melestarikan rumah tradisional berarti menjaga peninggalan arsitektur sekaligus nilai budaya masyarakat Palembang.'
+      }
     ],
     glossary: [
       {
         term: 'Bari',
-        meaning: 'Kosakata bahasa Palembang yang berarti lama, kuno, atau bersejarah dari masa lampau.',
+        meaning: 'Istilah yang bermakna lama atau berasal dari masa dahulu.'
       },
       {
-        term: 'Ukiran Lak & Prada',
-        meaning: 'Seni ukir kayu khas Palembang yang dilapisi cat merah marun (kesumba) dan warna emas mengilap (prada).',
+        term: 'Rumah Pusaka',
+        meaning: 'Rumah peninggalan keluarga yang diwariskan antargenerasi.'
       },
       {
-        term: 'Ngobeng',
-        meaning: 'Tradisi makan bersama khas Palembang secara duduk bersila melingkar di ruang tengah rumah adat.',
+        term: 'Ragam Hias',
+        meaning: 'Unsur dekoratif yang digunakan untuk memperindah bagian bangunan.'
       },
       {
-        term: 'Madik',
-        meaning: 'Tahap awal dalam adat pernikahan Palembang ketika utusan pihak pria datang berkenalan dan menanyakan status gadis di rumah keluarga.',
-      },
+        term: 'Ukiran',
+        meaning: 'Hiasan yang dibuat dengan memahat permukaan kayu atau bahan lainnya.'
+      }
     ],
     funFact:
-      'Di dalam Rumah Bari sering diadakan tradisi makan "ngobeng", di mana hidangan disajikan secara estafet dari satu tangan ke tangan berikutnya sebelum dinikmati bersama secara bersila!',
+      'Rumah tradisional lama di Palembang dapat memiliki bentuk atap dan ragam hias yang berbeda-beda. Karena itu, Rumah Bari lebih tepat dipahami sebagai sebutan rumah lama atau warisan, bukan selalu sebagai bentuk arsitektur yang terpisah.',
     miniQuiz: {
-      question: 'Perpaduan warna khas apa yang menghiasi ukiran kayu tradisional di dalam Rumah Bari?',
-      options: ['Merah marun (lak) dan kuning emas (prada)', 'Biru laut dan perak', 'Hijau tua dan putih'],
-      answerIndex: 0,
-      explanation: 'Tepat! Ukiran kayu khas Palembang pada Rumah Bari terkenal dengan perpaduan warna dasar merah marun (lak) dan lapisan emas (prada).',
+      question: 'Apa makna istilah Bari dalam konteks rumah tradisional Palembang?',
+      options: [
+        'Rumah terapung',
+        'Rumah lama atau peninggalan dahulu',
+        'Rumah khusus tempat berdagang'
+      ],
+      answerIndex: 1,
+      explanation:
+        'Benar! Bari berkaitan dengan makna lama atau peninggalan masa dahulu.'
     },
-  },
+    references: [
+      {
+        title: 'Kerajinan Ukiran Kayu Di Palembang',
+        author: 'Mudra: Jurnal Seni Budaya',
+        year: 2018,
+        type: 'Jurnal ilmiah',
+        url: 'https://jurnal.isi-dps.ac.id/index.php/mudra/article/view/131'
+      }
+    ]
+  }
 };
+
+export const rumahLimasModules = rumahAdatModules;

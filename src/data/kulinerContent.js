@@ -1,3 +1,4 @@
+
 export const kulinerModules = {
   'pempek-cuko': {
     readTime: '13 Menit Baca',
@@ -5,146 +6,202 @@ export const kulinerModules = {
     subtitle: 'Ikon Kuliner Palembang dengan Kuah Cuko Pekat Warisan Sungai Musi',
     chapters: [
       {
-        heading: 'Sejarah "Apek" & Kekayaan Ikan Sungai Musi',
+        heading: 'Sejarah Kelesan & Kekayaan Ikan Sungai Musi',
         content:
-          'Pempek telah menjadi bagian tak terpisahkan dari identitas kuliner Palembang sejak masa Kesultanan Palembang Darussalam sekitar abad ke-16. Melimpahnya hasil tangkapan ikan air tawar di Sungai Musi mendorong masyarakat mengolah daging ikan giling bersama tepung sagu menjadi panganan gurih yang awet disimpan.\n\nMenurut cerita rakyat Palembang, nama "pempek" berasal dari sapaan "apek" (sebutan untuk pria Tionghoa perantau yang sudah berumur). Kala itu, seorang perantau Tionghoa yang tinggal di tepi Sungai Musi berinisiatif mengolah ikan menjadi adonan kenyal dan menjajakannya berkeliling kampung. Warga yang memanggil "Pek... Apek!" lama-kelamaan menamai panganan tersebut sebagai pempek.',
+          'Pempek merupakan salah satu kuliner tradisional yang menjadi identitas masyarakat Palembang, Sumatera Selatan. Menurut penelitian sejarah kuliner, pempek pada masa lampau dikenal dengan nama kelesan. Makanan ini dibuat dari daging ikan yang dihaluskan, dicampur tepung sagu, air, dan garam, kemudian dibentuk dan direbus.\n\nPerkembangan pempek tidak terlepas dari kekayaan sumber daya perairan Sumatera Selatan. Sungai Musi dan wilayah perairan sekitarnya menyediakan berbagai jenis ikan yang dimanfaatkan masyarakat sebagai bahan pangan. Tradisi pengolahan ikan dan sagu tersebut berkembang sejak masa Kesultanan Palembang dan kemudian menjadi bagian dari kehidupan sosial masyarakat.',
         highlight:
-          'Pada masa lampau, ikan belida merupakan bahan baku utama pempek karena dagingnya sangat lembut dan manis. Kini posisinya digantikan ikan tenggiri dan ikan gabus demi menjaga kelestarian populasi ikan belida.',
+          'Penelitian sejarah mencatat bahwa kelesan merupakan salah satu bentuk awal perkembangan pempek. Nama dan teknik pengolahannya mengalami perkembangan seiring perubahan tradisi kuliner masyarakat Palembang.'
       },
       {
-        heading: 'Rahasia Kuah Cuko: Gula Batok Lubuklinggau',
+        heading: 'Rahasia Kuah Cuko: Perpaduan Gula, Asam, dan Rempah',
         content:
-          'Keautentikan pempek Palembang sangat ditentukan oleh kualitas "cuko"—kuah berwarna hitam kecokelatan pekat dengan perpaduan rasa pedas, manis, dan asam yang seimbang. Bahan terpenting dalam pembuatan cuko asli Palembang adalah gula batok (gula aren cetak khusus dari daerah Lubuklinggau dan Curup) yang berwarna cokelat gelap alami.\n\nGula batok direbus bersama air hingga larut, lalu dipadukan dengan bumbu halus berupa bawang putih dalam jumlah banyak, cabai rawit hijau atau merah, asam jawa, garam, serta ebi (udang kering) sangrai yang dihaluskan. Cuko yang baik memiliki kekentalan pas sehingga melekat sempurna pada permukaan pempek.',
+          'Keistimewaan pempek Palembang sangat erat kaitannya dengan cuko, yaitu kuah berwarna cokelat gelap yang memiliki perpaduan rasa manis, pedas, asam, dan gurih. Cuko menjadi pelengkap utama yang memberikan karakter rasa khas pada pempek.\n\nBahan dasar pembuatan cuko umumnya terdiri atas gula aren atau gula batok, bawang putih, cabai, asam jawa, air, dan garam. Beberapa resep juga menggunakan ebi atau udang kering untuk memperkuat cita rasa gurih. Seluruh bahan direbus hingga menghasilkan kuah dengan aroma rempah yang kuat dan rasa yang seimbang.\n\nKomposisi cuko dapat berbeda antara satu keluarga dan pembuat pempek dengan pembuat lainnya. Perbedaan tersebut menjadi bagian dari kekayaan tradisi kuliner Palembang.',
         highlight:
-          'Masyarakat Palembang memiliki tradisi khas menyantap pempek dengan cara "nyeruput cuko"—menghirup kuah cuko langsung dari mangkuk kecil setelah memakan potongan pempek.',
+          'Cuko bukan sekadar saus pelengkap, melainkan bagian penting dari identitas rasa pempek Palembang.'
       },
       {
         heading: 'Ragam Varian Pempek & Isiannya',
         content:
-          'Dari satu adonan dasar ikan giling, tepung sagu (tapioka), air, dan garam, masyarakat Palembang menciptakan puluhan bentuk pempek dengan tekstur berbeda:\n\n1. Pempek Kapal Selam: pempek berukuran besar berbentuk kantung yang diisi telur ayam utuh sebelum direbus.\n2. Pempek Lenjer: berbentuk silinder memanjang tanpa isian yang menonjolkan rasa asli gurih ikan.\n3. Pempek Adaan: berbentuk bulat seperti bakso yang adonannya dicampur santan, irisan bawang merah, dan daun bawang lalu langsung digoreng tanpa direbus.\n4. Pempek Kulit: berbahan dasar kulit ikan yang digiling halus sehingga menghasilkan tekstur renyah dan aroma ikan yang kuat.\n5. Pempek Pistel: berbentuk pastel yang diisi tumisan pepaya muda parut berbumbu ebi.',
+          'Dari adonan dasar ikan giling dan tepung sagu, masyarakat Palembang mengembangkan berbagai bentuk pempek dengan karakteristik dan cara pengolahan yang berbeda.\n\n1. Pempek Kapal Selam: berbentuk kantung besar dengan isian telur ayam yang direbus bersama adonan.\n2. Pempek Lenjer: berbentuk silinder memanjang tanpa isian yang menonjolkan cita rasa ikan.\n3. Pempek Adaan: berbentuk bulat dan umumnya dibuat dengan tambahan bawang serta santan, kemudian langsung digoreng.\n4. Pempek Kulit: dibuat menggunakan kulit ikan yang dihaluskan sehingga menghasilkan aroma ikan yang lebih kuat.\n5. Pempek Pistel: berbentuk menyerupai pastel dengan isian tumisan pepaya muda berbumbu.\n6. Pempek Keriting: memiliki bentuk berulir seperti mi yang dibentuk menggunakan alat khusus.\n\nSetiap varian memiliki karakteristik tersendiri, baik dari segi bentuk, tekstur, bahan tambahan, maupun cara memasaknya.',
         highlight:
-          'Dalam penyajiannya, pempek selalu ditemani potongan dadu mentimun segar dan taburan bubuk ebi untuk menetralkan rasa pedas cuko.',
+          'Keanekaragaman bentuk pempek menunjukkan kreativitas masyarakat Palembang dalam mengolah bahan dasar ikan dan sagu menjadi berbagai jenis makanan.'
       },
       {
-        heading: 'Teknik Mengulen Adonan Agar Kenyal Lembut',
+        heading: 'Teknik Mengolah Adonan Agar Kenyal dan Lembut',
         content:
-          'Membuat pempek dengan tekstur kenyal namun tidak keras ("alod") membutuhkan teknik pencampuran khusus. Daging ikan segar yang sudah dihaluskan dicampur terlebih dahulu dengan air dingin dan garam hingga mengental membentuk gel protein alami.\n\nSetelah adonan ikan mengental, tepung sagu dimasukkan secara bertahap dan diaduk ringan menggunakan ujung jari tanpa ditekan terlalu kuat. Menguleni adonan pempek secara berlebihan justru membuat tekstur pempek menjadi keras setelah direbus.',
+          'Pembuatan pempek membutuhkan perhatian khusus dalam mengolah daging ikan dan tepung sagu. Daging ikan yang telah dihaluskan dicampurkan dengan air dan garam hingga tercampur merata. Setelah itu, tepung sagu dimasukkan secara bertahap.\n\nAdonan perlu dicampur dengan perlahan agar tepung tidak mengalami pengadukan berlebihan. Pengolahan yang kurang tepat dapat membuat tekstur pempek menjadi terlalu padat atau keras setelah dimasak.\n\nPempek umumnya direbus dalam air mendidih hingga matang. Setelah itu, pempek dapat langsung disajikan atau digoreng terlebih dahulu sesuai jenis dan selera.',
         highlight:
-          'Air yang digunakan untuk mengadon ikan wajib bersuhu dingin agar kesegaran daging ikan terjaga dan adonan mengembang sempurna.',
+          'Kualitas pempek ditentukan oleh kesegaran ikan, perbandingan bahan, serta teknik pencampuran adonan yang tepat.'
       },
       {
-        heading: 'Budaya Jamuan & Oleh-Oleh Khas Sumsel',
+        heading: 'Budaya Jamuan & Oleh-Oleh Khas Sumatera Selatan',
         content:
-          'Di Palembang, pempek bukan sekadar jajanan pinggir jalan, melainkan hidangan wajib dalam setiap acara keluarga—mulai dari sarapan pagi, arisan, kenduri, hingga sajian utama saat Hari Raya Idulfitri.\n\nBerkat teknologi pengemasan vakum dan pempek lenjer kering ("pempek dos/lenjer rebus"), kuliner warisan Sungai Musi ini kini dikirim ke seluruh Nusantara dan mancanegara sebagai duta kuliner Sumatera Selatan.',
+          'Bagi masyarakat Palembang, pempek bukan sekadar makanan sehari-hari, tetapi juga bagian dari tradisi sosial dan budaya. Pempek kerap disajikan ketika keluarga berkumpul, menerima tamu, mengadakan acara keluarga, maupun merayakan hari besar.\n\nTradisi masyarakat Palembang yang dikenal dengan istilah nginum juga menjadi salah satu ruang sosial tempat pempek dinikmati bersama keluarga dan kerabat. Kebiasaan berkumpul tersebut memperlihatkan hubungan antara makanan dan kehidupan sosial masyarakat.\n\nSeiring perkembangan zaman, pempek juga berkembang menjadi produk usaha mikro, kecil, dan menengah. Teknologi pengemasan serta distribusi memungkinkan pempek dipasarkan ke berbagai wilayah Indonesia dan menjadi salah satu oleh-oleh yang identik dengan Kota Palembang.',
         highlight:
-          'Pempek Palembang telah ditetapkan sebagai Warisan Budaya Takbenda Indonesia karena nilai sejarah dan kearifan pengolahan pangan lokalnya.',
-      },
+          'Pempek telah berkembang dari makanan tradisional menjadi identitas budaya sekaligus produk ekonomi kreatif masyarakat Sumatera Selatan.'
+      }
     ],
     glossary: [
       {
+        term: 'Pempek',
+        meaning: 'Makanan tradisional Palembang yang dibuat dari daging ikan giling dan tepung sagu, umumnya disajikan bersama kuah cuko.'
+      },
+      {
+        term: 'Kelesan',
+        meaning: 'Sebutan yang dikenal dalam sejarah perkembangan pempek sebagai makanan olahan ikan dan sagu masyarakat Palembang.'
+      },
+      {
         term: 'Cuko',
-        meaning: 'Kuah hitam pekat khas pendamping pempek yang terbuat dari gula batok, bawang putih, cabai rawit, asam jawa, dan ebi.',
+        meaning: 'Kuah khas pendamping pempek yang umumnya dibuat dari gula aren, bawang putih, cabai, dan asam jawa.'
       },
       {
         term: 'Gula Batok',
-        meaning: 'Gula aren cetak berwarna cokelat tua pekat dari Lubuklinggau yang menjadi kunci warna dan rasa legit cuko asli Palembang.',
+        meaning: 'Gula cetak berbahan nira yang digunakan sebagai salah satu bahan pemanis dan pemberi warna pada cuko.'
       },
       {
-        term: 'Nyeruput Cuko',
-        meaning: 'Kebiasaan khas masyarakat Palembang meminum kuah cuko langsung dari mangkuk kecil menggunakan mulut tanpa sendok.',
+        term: 'Nginum',
+        meaning: 'Tradisi berkumpul dan berbincang masyarakat Palembang yang juga berkaitan dengan kebiasaan menyajikan makanan dan minuman.'
       },
       {
         term: 'Pempek Pistel',
-        meaning: 'Varian pempek berbentuk setengah lingkaran yang diisi tumisan pepaya muda parut gurih.',
+        meaning: 'Varian pempek berbentuk menyerupai pastel dengan isian tumisan pepaya muda berbumbu.'
       },
       {
         term: 'Ikan Belida',
-        meaning: 'Ikan sungai endemik Sumatera yang dahulu menjadi bahan baku utama pempek sebelum berstatus dilindungi.',
-      },
+        meaning: 'Salah satu jenis ikan air tawar yang secara historis dikenal sebagai bahan pembuatan pempek.'
+      }
     ],
     funFact:
-      'Cuko pempek asli Palembang tidak menggunakan cuka makan sintetis putih! Rasa asam segarnya berasal dari asam jawa (atau perasan jeruk kunci) yang dimasak bersama gula batok dan bawang putih sehingga aman di lambung dan aromanya harum.',
+      'Pada masa lampau, pempek dikenal dengan nama kelesan. Penelitian sejarah kuliner Palembang menjelaskan bahwa makanan ini berkembang dari kebiasaan masyarakat mengolah ikan dan sagu menjadi makanan yang dapat direbus maupun digoreng.',
     miniQuiz: {
-      question: 'Mengapa adonan tepung sagu pada pempek tidak boleh diuleni dengan tekanan terlalu kuat?',
-      options: ['Agar tekstur pempek tidak menjadi keras (alod) setelah direbus', 'Agar warna pempek tidak berubah hitam', 'Agar adonan cepat mencair'],
+      question: 'Apa nama makanan yang dikenal sebagai salah satu bentuk awal perkembangan pempek dalam sejarah kuliner Palembang?',
+      options: [
+        'Kelesan',
+        'Laksan',
+        'Celimpungan'
+      ],
       answerIndex: 0,
-      explanation: 'Tepat! Tepung sagu cukup diaduk ringan dengan ujung jari setelah daging ikan mengental agar hasil pempek kenyal lembut dan tidak keras.',
+      explanation:
+        'Benar! Kelesan merupakan nama yang dikenal dalam sejarah perkembangan pempek, yaitu olahan ikan dan sagu yang menjadi bagian dari tradisi kuliner masyarakat Palembang.'
     },
+    references: [
+      {
+        author: 'Wargadalem, F. R., Wasino, & Yulifar, L.',
+        year: 2023,
+        title: 'Pempek Palembang: History, Food Making Tradition, and Ethnic Identity.',
+        publication: 'Journal of Ethnic Foods, 10, Article 45.',
+        doi: 'https://doi.org/10.1186/s42779-023-00209-z'
+      },
+      {
+        author: 'Syarifuddin, Arfilla, D., & Fadilla.',
+        year: 2022,
+        title: 'Eksistensi Kuliner Pempek sebagai Icon Kota Palembang (Studi Sejarah dan Budaya).',
+        publication: 'Rihlah: Jurnal Sejarah dan Kebudayaan, 10(2), 133–144.',
+        doi: 'https://doi.org/10.24252/rihlah.v10i01.35146'
+      },
+      {
+        author: 'Sadono, A. C.',
+        year: 2023,
+        title: 'Historical Traces and Cultural Values of Palembang’s Traditional Culinary Heritage as an Indonesian Cultural Icon.',
+        publication: 'Indonesian Journal of Tourism and Hospitality Management, 2(1), 117–132.',
+        doi: 'https://doi.org/10.55927/wakatobi.v2i1.9775'
+      }
+    ]
   },
 
+  
   'tekwan-model': {
     readTime: '11 Menit Baca',
     xp: 100,
-    subtitle: 'Sajian Berkuah Kaldu Kepala Udang Segar Kebanggaan Wong Kito',
+    subtitle: 'Sajian Berkuah Kaldu Udang Segar Kebanggaan Wong Kito',
     chapters: [
       {
-        heading: 'Filosofi "Bekotek Samo Kawan"',
+        heading: 'Filosofi Bekotek Samo Kawan',
         content:
-          'Tekwan merupakan kuliner berkuah bening paling terkenal dari Kota Palembang yang berbahan dasar olahan ikan dan sagu. Menurut cerita lisan masyarakat Palembang, nama "Tekwan" berasal dari singkatan ungkapan bahasa Palembang "bekotek samo kawan", yang artinya mengobrol santai bersama sahabat.\n\nFilosofi ini lahir karena semangkuk tekwan hangat paling nikmat disantap bersama-sama di sore hari atau saat berkumpul bersama keluarga dan kerabat.',
+          'Tekwan merupakan salah satu kuliner tradisional Palembang yang dibuat dari adonan ikan dan tepung sagu, kemudian disajikan bersama kuah kaldu gurih. Hidangan ini memiliki bentuk khas berupa butiran kecil menyerupai bakso ikan.\n\nMenurut penuturan populer masyarakat Palembang, nama Tekwan sering dihubungkan dengan ungkapan bahasa Palembang "bekotek samo kawan", yang berarti berbincang bersama teman. Ungkapan tersebut menggambarkan kebiasaan menikmati makanan sambil berkumpul dan bercengkerama dengan keluarga maupun sahabat.\n\nTekwan kemudian berkembang menjadi salah satu hidangan berkuah yang mudah ditemukan di berbagai kedai makanan tradisional Palembang.',
         highlight:
-          'Butiran tekwan dibentuk dengan cara mencubit adonan ikan-sagu kecil-kecil menggunakan ujung jari langsung ke dalam air mendidih sehingga bentuknya menyerupai gumpalan awan putih.',
+          'Tekwan tidak hanya dikenal karena cita rasanya, tetapi juga karena kedekatannya dengan kebiasaan masyarakat Palembang menikmati hidangan bersama.'
       },
       {
-        heading: 'Rahasia Kuah Kaldu Kepala Udang Satang',
+        heading: 'Rahasia Kuah Kaldu Udang yang Gurih',
         content:
-          'Berbeda dari pempek yang disajikan dengan cuko asam pedas, tekwan disiram kuah bening gurih yang kaya aroma laut. Kaldu utamanya dibuat dari rebusan kepala dan kulit udang segar (terutama udang satang dari Sungai Musi) yang ditumis bersama bawang putih, bawang merah, dan merica.\n\nDalam semangkuk tekwan, butiran bakso ikan ditemani oleh irisan korek api bengkuang segar, jamur kuping hitam, bunga sedap malam kering ("kimcam"), soun lembut, irisan daun bawang, seledri, dan taburan bawang goreng.',
+          'Keistimewaan Tekwan terletak pada kuah beningnya yang memiliki aroma gurih dan rasa kaldu yang khas. Kuah tersebut umumnya dibuat dari rebusan kepala dan kulit udang yang dimasak bersama bawang putih, bawang merah, merica, dan bumbu lainnya.\n\nDalam penyajiannya, butiran adonan ikan dan sagu dipadukan dengan berbagai pelengkap seperti irisan bengkuang, jamur kuping, bunga sedap malam kering, soun, daun bawang, seledri, dan bawang goreng.\n\nPerpaduan bahan tersebut menghasilkan hidangan berkuah yang memiliki tekstur beragam serta aroma rempah yang menggugah selera.',
         highlight:
-          'Bunga sedap malam kering yang diikat simpul kecil menjadi kunci aroma wangi khas kuah tekwan yang tidak tergantikan.',
+          'Bunga sedap malam kering menjadi salah satu bahan pelengkap yang dikenal memberikan aroma khas pada kuah Tekwan.'
       },
       {
-        heading: 'Mengenal Model Ikan & Model Gendum',
+        heading: 'Mengenal Model Ikan dan Model Gendum',
         content:
-          'Saudara kembar tekwan yang selalu hadir di kedai kuliner Palembang adalah "Model". Model Ikan dibuat dari adonan pempek berukuran besar yang membungkus potongan tahu putih di bagian tengahnya. Adonan tersebut digoreng hingga berkulit keemasan, lalu dipotong-potong sebelum disiram kuah kaldu udang yang sama dengan tekwan.\n\nSelain Model Ikan, masyarakat Palembang juga mengenal "Model Gendum"—varian ekonomis dan empuk yang dibuat dari adonan tepung terigu ("gendum"), ragi, dan telur yang digoreng lalu disajikan dengan kuah kaldu udang.',
+          'Selain Tekwan, masyarakat Palembang juga mengenal hidangan berkuah bernama Model. Kedua makanan ini memiliki kemiripan karena sama-sama menggunakan kuah kaldu yang gurih, tetapi berbeda dalam bentuk dan cara pengolahan bahan utamanya.\n\nModel Ikan dibuat dari adonan ikan dan sagu yang membungkus tahu putih. Adonan tersebut kemudian digoreng hingga bagian luarnya berwarna keemasan. Setelah matang, Model dipotong-potong dan disajikan bersama kuah kaldu.\n\nSelain Model Ikan, terdapat pula Model Gendum yang menggunakan tepung terigu sebagai bahan dasar adonannya. Teksturnya cenderung lebih empuk dan berbeda dari Model Ikan yang menggunakan adonan ikan dan sagu.',
         highlight:
-          'Perpaduan renyahnya kulit luar model goreng yang menyerap kuah kaldu udang hangat dengan lembutnya tahu putih di dalam memberikan sensasi rasa yang kaya.',
+          'Perbedaan bahan dasar dan teknik pengolahan menjadikan Tekwan, Model Ikan, dan Model Gendum memiliki karakteristik tersendiri.'
       },
       {
-        heading: 'Pelengkap Wajib: Sambal Cabai Rawit & Jeruk Kunci',
+        heading: 'Pelengkap Wajib: Sambal dan Jeruk Kunci',
         content:
-          'Untuk menyesuaikan selera tiap penikmatnya, kuah tekwan dan model dimasak dengan rasa gurih bersih tanpa cabai. Saat disajikan di meja makan, tersedia sambal cabai rawit hijau tumbuk murni, kecap asin, serta belahan jeruk kunci (jeruk sambal).\n\nPerasan jeruk kunci memberikan aroma sitrus segar yang langsung membangkitkan selera makan.',
+          'Tekwan dan Model umumnya disajikan dengan kuah gurih yang tidak terlalu pedas sehingga penikmatnya dapat menambahkan pelengkap sesuai selera.\n\nBeberapa pelengkap yang biasa disediakan antara lain sambal cabai rawit, kecap asin, jeruk kunci, serta bawang goreng. Sambal memberikan sensasi pedas, sedangkan perasan jeruk kunci menghadirkan aroma sitrus dan rasa asam segar.\n\nKombinasi pelengkap tersebut membuat rasa kuah dapat disesuaikan dengan selera setiap orang.',
         highlight:
-          'Irisan bengkuang di dalam kuah tekwan tetap dipertahankan renyah dengan cara memasukkannya sesaat sebelum kuah diangkat.',
+          'Jeruk kunci memberikan sentuhan asam segar yang melengkapi rasa gurih kaldu udang pada Tekwan dan Model.'
       },
       {
-        heading: 'Sajian Favorit Hari Raya & Pesta Rakyat',
+        heading: 'Sajian Favorit dalam Tradisi Kuliner Wong Kito',
         content:
-          'Selain pempek, tekwan dan model adalah menu yang hampir selalu hadir di ruang jamuan rumah warga Palembang saat Hari Raya Idulfitri maupun acara syukuran keluarga.\n\nKini butiran tekwan kering juga banyak diproduksi oleh UMKM Palembang sehingga dapat dimasak praktis kapan saja.',
+          'Tekwan dan Model telah menjadi bagian dari kekayaan kuliner masyarakat Palembang. Kedua hidangan tersebut dapat dinikmati sebagai menu sarapan, makan siang, maupun hidangan ketika berkumpul bersama keluarga.\n\nDalam perkembangannya, Tekwan juga diproduksi dalam bentuk kering dan kemasan praktis agar lebih mudah disimpan serta dipasarkan ke luar daerah. Inovasi tersebut membantu memperluas jangkauan pemasaran kuliner tradisional Palembang.\n\nUpaya pelestarian Tekwan juga dilakukan melalui kegiatan pengenalan resep dan pelatihan pengolahan makanan tradisional kepada masyarakat.',
         highlight:
-          'Tekwan dan model mencerminkan kreativitas dapur Wong Kito dalam mengolah satu bahan dasar ikan menjadi beragam hidangan berkarakter.',
-      },
+          'Tekwan menjadi contoh kreativitas masyarakat Palembang dalam mengembangkan olahan ikan menjadi hidangan tradisional yang tetap digemari hingga sekarang.'
+      }
     ],
     glossary: [
       {
-        term: 'Bekotek Samo Kawan',
-        meaning: 'Ungkapan bahasa Palembang yang berarti berbincang santai bersama teman, diyakini sebagai asal nama Tekwan.',
+        term: 'Tekwan',
+        meaning: 'Hidangan berkuah khas Palembang yang terbuat dari butiran adonan ikan dan tepung sagu dengan pelengkap sayuran serta kuah kaldu.'
       },
       {
-        term: 'Kimcam (Bunga Sedap Malam)',
-        meaning: 'Kuncup bunga sedap malam kering yang disimpul dan direbus dalam kuah tekwan untuk memberikan aroma harum khas.',
+        term: 'Bekotek Samo Kawan',
+        meaning: 'Ungkapan bahasa Palembang yang berarti berbincang bersama teman dan sering dikaitkan dengan cerita asal-usul nama Tekwan.'
+      },
+      {
+        term: 'Kimcam',
+        meaning: 'Sebutan untuk bunga sedap malam kering yang digunakan sebagai salah satu pelengkap kuah Tekwan.'
       },
       {
         term: 'Model Ikan',
-        meaning: 'Olahan adonan pempek berisi tahu putih yang digoreng dan dipotong-potong sebelum disiram kuah kaldu udang.',
+        meaning: 'Olahan adonan ikan dan sagu berisi tahu putih yang digoreng kemudian disajikan bersama kuah kaldu.'
       },
       {
         term: 'Model Gendum',
-        meaning: 'Varian model berbahan dasar tepung terigu (gendum) dan ragi yang bertekstur empuk seperti roti goreng berkuah.',
+        meaning: 'Variasi Model yang menggunakan tepung terigu sebagai bahan dasar adonan.'
       },
       {
         term: 'Jeruk Kunci',
-        meaning: 'Jeruk limau kecil beraroma wangi khas Sumatera yang diperas di atas kuah tekwan dan pindang.',
-      },
+        meaning: 'Jeruk berukuran kecil dengan aroma khas yang digunakan untuk memberikan rasa asam segar pada makanan.'
+      }
     ],
     funFact:
-      'Dalam bahasa Palembang, tepung terigu sering disebut "tepung gendum" (serapan dari kata gandum). Itulah sebabnya model yang dibuat dari adonan tepung terigu dinamakan Model Gendum!',
+      'Tekwan dan Model memiliki kuah yang serupa, tetapi bentuk makanan utamanya berbeda. Tekwan berupa butiran kecil adonan ikan, sedangkan Model dibuat dalam ukuran lebih besar dan umumnya berisi tahu putih.',
     miniQuiz: {
-      question: 'Apa isian utama yang dibungkus di dalam adonan Model Ikan khas Palembang sebelum digoreng?',
-      options: ['Tahu putih', 'Telur puyuh', 'Daging ayam cincang'],
+      question: 'Apa isian utama yang dibungkus di dalam adonan Model Ikan khas Palembang?',
+      options: [
+        'Tahu putih',
+        'Telur puyuh',
+        'Daging ayam cincang'
+      ],
       answerIndex: 0,
-      explanation: 'Benar! Model Ikan dibuat dari adonan ikan-sagu yang membungkus tahu putih di bagian tengahnya, lalu digoreng dan disiram kuah kaldu udang.',
+      explanation:
+        'Benar! Model Ikan dibuat dari adonan ikan dan sagu yang membungkus tahu putih, kemudian digoreng dan disajikan bersama kuah kaldu.'
     },
+    references: [
+      {
+        author: 'Susanti, E., Afrizal, Nurdiana, Roswati, & Fiprinita, R.',
+        year: 2022,
+        title: 'Pemberdayaan Kelompok Ibu-ibu dan Remaja Puteri dalam Pelestarian Masakan Khas Palembang (Tekwan).',
+        publication: 'Tasnim Journal for Community Service, 3(2).',
+        doi: null
+      }
+    ]
   },
 
+  
   'pindang-patin': {
     readTime: '12 Menit Baca',
     xp: 100,
@@ -153,202 +210,297 @@ export const kulinerModules = {
       {
         heading: 'Anugerah Sungai Batanghari Sembilan',
         content:
-          'Sumatera Selatan dikenal dengan julukan "Bumi Batanghari Sembilan" karena dialiri sembilan sungai besar yang bermuara ke Sungai Musi, seperti Sungai Ogan, Komering, Lematang, Rawas, dan Lakitan. Kekayaan perairan tawar ini menghasilkan ikan-ikan sungai berkualitas tinggi seperti patin, baung, gabus, dan lais.\n\nDari tradisi dapur masyarakat pesisir sungai itulah lahir Pindang Patin—sup ikan berkuah kuning bening tanpa santan yang memadukan rasa gurih, pedas, asam, dan manis segar.',
+          'Sumatera Selatan dikenal dengan sebutan Bumi Batanghari Sembilan yang menggambarkan kekayaan jaringan sungai di wilayah tersebut. Sungai Musi beserta anak-anak sungainya seperti Sungai Ogan, Komering, Lematang, Rawas, dan Lakitan telah menjadi sumber kehidupan masyarakat sejak dahulu.\n\nKekayaan perairan tersebut menyediakan berbagai jenis ikan air tawar seperti patin, baung, gabus, dan lais. Masyarakat kemudian mengembangkan berbagai cara pengolahan ikan menjadi makanan sehari-hari, salah satunya Pindang Patin.\n\nPindang Patin merupakan hidangan ikan berkuah yang memiliki perpaduan rasa gurih, pedas, asam, dan segar. Hidangan ini menjadi salah satu kuliner yang identik dengan masyarakat Sumatera Selatan.',
         highlight:
-          'Daging ikan patin sungai memiliki tekstur lembut dan lemak alami yang gurih sehingga sangat cocok dimasak dengan kuah pindang yang ringan.',
+          'Pindang Patin memperlihatkan hubungan erat antara kekayaan sumber daya sungai dan tradisi pengolahan makanan masyarakat Sumatera Selatan.'
       },
       {
-        heading: 'Racikan Rempah & Kunci Kesegaran Nanas',
+        heading: 'Racikan Rempah dan Kesegaran Kuah Pindang',
         content:
-          'Berbeda dari pindang di Pulau Jawa yang umumnya menggunakan kecap manis atau keluak, Pindang Sumatera Selatan memakai bumbu dasar kunyit, lengkuas, serai memar, bawang merah, bawang putih, cabai merah, dan sedikit terasi bakar.\n\nKeunikan utama Pindang Patin terletak pada penambahan potongan buah nanas matang, tomat merah, daun kemangi, serta air asam jawa (atau belimbing wuluh). Enzim alami dalam nanas membantu melunakkan serat ikan, menghilangkan bau tanah/amis ikan air tawar, serta menghadirkan rasa manis-asam menyegarkan.',
+          'Ciri khas Pindang Patin terletak pada kuahnya yang kaya rempah dan memiliki perpaduan rasa asam serta pedas. Bumbu yang umum digunakan antara lain kunyit, lengkuas, serai, bawang merah, bawang putih, cabai, dan terasi.\n\nBeberapa resep juga menggunakan potongan nanas, tomat, daun kemangi, asam jawa, atau belimbing wuluh untuk menghasilkan rasa segar. Penggunaan bahan-bahan tersebut dapat berbeda berdasarkan tradisi keluarga dan daerah asal resep.\n\nIkan patin dimasukkan ke dalam kuah berbumbu yang telah mendidih. Proses memasak dilakukan dengan hati-hati agar daging ikan tetap utuh dan tidak mudah hancur.',
         highlight:
-          'Ikan patin dimasukkan saat kuah rempah sudah mendidih dan tidak diaduk terlalu sering agar potongan daging ikan tetap utuh.',
+          'Perpaduan rempah, ikan patin, dan bahan bercita rasa asam menjadi karakter utama yang membedakan Pindang Patin dari sup ikan lainnya.'
       },
       {
         heading: 'Ragam Pindang Daerah di Sumatera Selatan',
         content:
-          'Hampir setiap kabupaten di Sumatera Selatan memiliki variasi racikan pindang yang menjadi kebanggaan daerah masing-masing:\n\n1. Pindang Pegagan (Ogan Komering Ilir): memiliki kuah merah kecokelatan yang pekat dengan dominasi rasa asam jawa dan terasi yang kuat.\n2. Pindang Meranjat (Ogan Ilir): terkenal paling pedas karena menggunakan gilingan cabai merah dalam jumlah melimpah.\n3. Pindang Musi Rawas & Lubuklinggau: kaya akan daun kemangi, irisan nanas, dan kerap memakai ikan baung atau patin sungai.',
+          'Setiap daerah di Sumatera Selatan memiliki variasi pindang dengan karakteristik rasa dan racikan bumbu tersendiri. Keanekaragaman tersebut menjadi bagian dari kekayaan gastronomi daerah.\n\n1. Pindang Pegagan: dikenal sebagai salah satu variasi pindang dari masyarakat kawasan Ogan Komering Ilir dengan karakter kuah berbumbu yang khas.\n2. Pindang Meranjat: berasal dari kawasan Meranjat, Kabupaten Ogan Ilir, dan dikenal dengan cita rasa pedas.\n3. Pindang Musi Rawas: merupakan variasi pindang yang berkembang dalam tradisi kuliner masyarakat Musi Rawas.\n4. Pindang Patin Palembang: menggunakan ikan patin sebagai bahan utama dengan kuah berbumbu yang memiliki perpaduan rasa asam, pedas, dan gurih.\n\nSelain menggunakan ikan, masyarakat Sumatera Selatan juga mengenal Pindang Tulang yang menggunakan tulang iga sapi sebagai bahan utamanya.',
         highlight:
-          'Selain ikan, masyarakat Sumatera Selatan juga mengenal Pindang Tulang yang menggunakan iga sapi berdaging empuk dengan bumbu pindang yang sama.',
+          'Variasi pindang di berbagai wilayah menunjukkan bahwa kuliner Sumatera Selatan memiliki kekayaan resep yang berkembang mengikuti tradisi masyarakat setempat.'
       },
       {
-        heading: 'Pasangan Serasi: Sambal Tempoyak & Sambal Buah',
+        heading: 'Pasangan Serasi: Sambal Tempoyak dan Sambal Buah',
         content:
-          'Menyantap Pindang Patin terasa kurang lengkap tanpa kehadiran sambal khas Sumatera Selatan. Pendamping paling ikonik adalah "Sambal Tempoyak"—sambal pedas yang dibuat dari daging buah durian yang telah difermentasi selama beberapa hari.\n\nSelain tempoyak, tersedia pula "Sambal Buah" yang terbuat dari campuran cabai, terasi, dan irisan mangga muda (kuini) atau kemang yang memberikan sensasi segar.',
+          'Menyantap Pindang Patin terasa semakin lengkap dengan berbagai sambal khas Sumatera Selatan. Salah satu pendamping yang dikenal luas adalah Sambal Tempoyak, yaitu sambal berbahan dasar tempoyak atau daging durian yang difermentasi.\n\nTempoyak memiliki rasa asam dan aroma khas hasil proses fermentasi. Bahan ini kemudian diolah bersama cabai dan bumbu lainnya untuk menghasilkan sambal dengan cita rasa yang kuat.\n\nSelain sambal tempoyak, terdapat pula Sambal Buah yang menggunakan campuran cabai, terasi, dan buah-buahan seperti mangga muda, kuini, atau kemang. Rasa asam dan segarnya menjadi pelengkap yang cocok untuk hidangan pindang.',
         highlight:
-          'Nasi putih hangat, potongan kepala atau badan patin pindang, lalapan rebus, dan sambal tempoyak merupakan perpaduan makan siang klasik Wong Kito.',
+          'Tempoyak merupakan salah satu hasil pengolahan pangan tradisional yang memperlihatkan kreativitas masyarakat Sumatera Selatan dalam memanfaatkan hasil pertanian lokal.'
       },
       {
         heading: 'Pindang sebagai Kuliner Pemersatu Keluarga',
         content:
-          'Dalam kehidupan sehari-hari masyarakat Sumatera Selatan, pindang adalah masakan rumahan utama yang disiapkan untuk makan siang keluarga maupun menjamu kerabat yang datang berkunjung dari luar kota.\n\nKesegaran kuahnya yang bebas santan menjadikan Pindang Patin digemari lintas generasi sebagai sajian sehat penuh rempah Nusantara.',
+          'Pindang telah menjadi bagian dari kehidupan sehari-hari masyarakat Sumatera Selatan. Hidangan ini sering disajikan sebagai menu makan siang keluarga maupun ketika menjamu kerabat dan tamu yang datang berkunjung.\n\nKuahnya yang kaya rempah, penggunaan ikan air tawar, serta pilihan bahan pelengkap menjadikan pindang sebagai makanan yang memiliki karakter rasa tersendiri.\n\nSaat ini, Pindang Patin juga berkembang sebagai salah satu daya tarik wisata kuliner Palembang. Berbagai rumah makan dan pelaku usaha kuliner memperkenalkan hidangan ini kepada wisatawan sebagai bagian dari identitas gastronomi daerah.',
         highlight:
-          'Aroma serai, kunyit, daun kemangi, dan nanas dari sepanci Pindang Patin yang mengepul hangat langsung membangkitkan rindu akan kampung halaman Sumsel.',
-      },
+          'Pindang Patin bukan hanya hidangan tradisional, tetapi juga bagian dari identitas kuliner dan potensi wisata gastronomi Sumatera Selatan.'
+      }
     ],
     glossary: [
       {
         term: 'Batanghari Sembilan',
-        meaning: 'Sebutan untuk sembilan aliran sungai besar di Sumatera Selatan yang menjadi sumber utama ikan air tawar seperti patin dan baung.',
+        meaning: 'Sebutan yang menggambarkan kekayaan jaringan sungai di wilayah Sumatera Selatan yang menjadi sumber kehidupan masyarakat.'
+      },
+      {
+        term: 'Pindang Patin',
+        meaning: 'Hidangan tradisional Sumatera Selatan berbahan ikan patin yang dimasak menggunakan kuah rempah dengan perpaduan rasa asam, pedas, dan gurih.'
       },
       {
         term: 'Tempoyak',
-        meaning: 'Daging buah durian yang difermentasi dengan sedikit garam hingga berasa asam-manis khas, diolah menjadi sambal pendamping pindang.',
+        meaning: 'Daging buah durian yang difermentasi dengan garam dan digunakan sebagai bahan berbagai masakan tradisional.'
       },
       {
         term: 'Pindang Meranjat',
-        meaning: 'Varian pindang khas Desa Meranjat, Kabupaten Ogan Ilir, yang terkenal dengan cita rasa kuah pedas menyengat.',
+        meaning: 'Variasi pindang yang berkembang di kawasan Meranjat, Kabupaten Ogan Ilir, Sumatera Selatan.'
+      },
+      {
+        term: 'Pindang Pegagan',
+        meaning: 'Variasi pindang yang dikenal dalam tradisi kuliner masyarakat Pegagan di Sumatera Selatan.'
       },
       {
         term: 'Sambal Buah',
-        meaning: 'Sambal terasi khas Sumatera Selatan yang dicampur cacahan buah mangga muda, kuini, atau kemang.',
-      },
+        meaning: 'Sambal khas daerah yang memadukan cabai dan bumbu dengan buah-buahan bercita rasa asam seperti mangga muda, kuini, atau kemang.'
+      }
     ],
     funFact:
-      'Potongan buah nanas di dalam Pindang Patin bukan sekadar hiasan—kandungan enzim bromelain alami pada nanas berfungsi menghilangkan bau amis ikan sungai sekaligus memberi rasa manis-asam alami pada kuah!',
+      'Sumatera Selatan memiliki beragam variasi pindang. Perbedaan daerah, bahan ikan, pilihan rempah, dan cara memasak menghasilkan karakter kuah yang berbeda-beda.',
     miniQuiz: {
-      question: 'Varian pindang khas Kabupaten Ogan Ilir manakah yang terkenal memiliki cita rasa paling pedas?',
-      options: ['Pindang Meranjat', 'Pindang Kudus', 'Pindang Serani'],
+      question: 'Apa bahan utama yang digunakan untuk membuat Tempoyak?',
+      options: [
+        'Daging buah durian yang difermentasi',
+        'Buah nanas yang dikeringkan',
+        'Kelapa parut yang disangrai'
+      ],
       answerIndex: 0,
-      explanation: 'Tepat! Pindang Meranjat dari Desa Meranjat, Kabupaten Ogan Ilir, terkenal dengan kuah merah kaya cabai yang sangat pedas.',
+      explanation:
+        'Tepat! Tempoyak dibuat dari daging buah durian yang difermentasi dengan sedikit garam hingga menghasilkan rasa dan aroma khas.'
     },
+    references: [
+      {
+        author: 'Aisyah, B. U., & Nurhayani, N.',
+        year: 2023,
+        title: 'Analisis Proses Pembuatan Pindang Ikan Patin sebagai Pembelajaran STEM: Study Kasus pada Pengolahan Ikan Patin menjadi Pindang di Kota Palembang.',
+        publication: 'Research and Practice of Educational Chemistry, 2(2), 26–35.',
+        doi: 'https://journal1.uinssc.ac.id/index.php/respec/article/view/16325'
+      },
+      {
+        author: 'Pratama, M., Yansah, M., & Sonjaya, A. M.',
+        year: 2024,
+        title: 'Identification of Pindang Cuisine as a Regional Identity (Culinary Gastronomy) of the City District of South Sumatra Province.',
+        publication: 'The Journal Gastronomy Tourism, 11(2).',
+        doi: 'https://doi.org/10.17509/gastur.v11i2.74255'
+      },
+      {
+        author: 'Noer, N. I. R., Hertati, L., & Asharie, A.',
+        year: 2022,
+        title: 'Penciptaan Peluang Usaha Kuliner Pindang Ikan Patin sebagai Makanan Khas Daerah Palembang.',
+        publication: 'Journal of Sustainable Community Service, 2(3), 157–166.',
+        doi: 'https://doi.org/10.55047/jscs.v2i3.595'
+      }
+    ]
   },
 
+  
   'mie-celor': {
     readTime: '11 Menit Baca',
     xp: 100,
     subtitle: 'Menu Sarapan Legendaris Berkuah Santan Kental Kaldu Ebi',
     chapters: [
       {
-        heading: 'Asal-Usul Nama & Teknik "Celor"',
+        heading: 'Asal-Usul Nama dan Teknik Celor',
         content:
-          'Mie Celor adalah hidangan mie berkuah kental khas Palembang yang sangat populer sebagai menu sarapan pagi. Dalam bahasa Melayu-Palembang, kata "celor" berarti mencelupkan bahan makanan sebentar ke dalam air mendidih.\n\nSesuai namanya, mie kuning segar berukuran besar (berdiameter hampir menyerupai mie udon Jepang) bersama tauge segar dimasukkan ke dalam saringan bambu bertangkai panjang, lalu dicelup-celupkan ke dalam panci air panas selama beberapa detik sebelum ditiriskan ke piring.',
+          'Mie Celor merupakan salah satu hidangan tradisional khas Palembang yang terkenal dengan kuah santan kental dan cita rasa gurih udang. Makanan ini banyak dijumpai sebagai menu sarapan masyarakat setempat.\n\nNama "celor" dikenal dalam tradisi bahasa Melayu setempat sebagai teknik mencelupkan bahan makanan sebentar ke dalam air panas atau air mendidih. Teknik tersebut digunakan untuk menghangatkan mie dan tauge sebelum disajikan.\n\nMie yang digunakan umumnya berukuran lebih besar dan tebal dibandingkan mie kuning biasa. Setelah dicelupkan ke dalam air panas, mie ditiriskan dan ditempatkan dalam mangkuk untuk kemudian disiram kuah.',
         highlight:
-          'Teknik mencelor menjaga tekstur mie tetap kenyal, hangat, dan tidak lembek saat disiram kuah panas.',
+          'Teknik mencelor menjadi salah satu ciri penyajian Mie Celor yang membedakannya dari berbagai hidangan mie berkuah lainnya.'
       },
       {
-        heading: 'Kuah Kental Gurih Santan & Ebi',
+        heading: 'Kuah Kental Gurih Santan dan Ebi',
         content:
-          'Keistimewaan utama Mie Celor terletak pada kuahnya yang berwarna krem kekuningan, kental, dan beraroma udang yang kuat. Kuah ini dibuat dari kaldu rebusan kepala dan kulit udang segar yang dimasak bersama santan kelapa, bumbu halus bawang putih, bawang merah, merica, serta bubuk ebi (udang kering) tumbuk.\n\nUntuk mendapatkan tekstur kuah yang kental dan lembut menyelimuti setiap helai mie, kuah santan udang tersebut diberi larutan tepung terigu atau maizena sambil terus diaduk perlahan di atas api kecil.',
+          'Keistimewaan utama Mie Celor terletak pada kuahnya yang berwarna krem kekuningan, memiliki tekstur kental, dan kaya rasa gurih. Kuah tersebut umumnya dibuat dari kaldu udang yang dipadukan dengan santan kelapa dan berbagai bumbu.\n\nBahan bumbu yang biasa digunakan meliputi bawang putih, bawang merah, merica, garam, serta ebi atau udang kering yang telah dihaluskan. Beberapa resep menggunakan tepung terigu atau tepung maizena untuk membantu menghasilkan tekstur kuah yang lebih kental.\n\nPerpaduan santan, kaldu udang, dan ebi menciptakan rasa gurih yang menjadi karakter khas Mie Celor Palembang.',
         highlight:
-          'Perpaduan gurihnya santan kelapa dengan kaldu udang dan ebi menciptakan cita rasa umami alami yang mengenyangkan.',
+          'Kaldu udang dan santan merupakan kombinasi bahan penting yang membentuk karakter kuah Mie Celor.'
       },
       {
-        heading: 'Susunan Topping & Pelengkap Khas',
+        heading: 'Susunan Topping dan Pelengkap Khas',
         content:
-          'Di atas tumpukan mie kuning dan tauge yang telah disiram kuah santan udang panas, ditata beragam pelengkap berwarna cerah: irisan telur ayam rebus, udang kupas rebus, irisan daun kucai hijau segar, seledri, serta taburan bawang merah goreng renyah.\n\nDi sisi piring biasanya disajikan sambal cabai rawit tumbuk dan potongan jeruk nipis untuk menambah kesegaran sesuai selera penikmatnya.',
+          'Seporsi Mie Celor umumnya terdiri atas mie kuning tebal dan tauge yang disiram kuah santan kaldu udang panas. Di atasnya ditambahkan berbagai pelengkap untuk memperkaya rasa dan tampilan hidangan.\n\nPelengkap yang sering digunakan antara lain telur rebus, udang, irisan daun bawang atau kucai, seledri, dan bawang goreng. Beberapa penjual juga menyediakan sambal cabai serta jeruk nipis untuk memberikan rasa pedas dan segar.\n\nPerpaduan mie yang kenyal, tauge yang renyah, kuah yang gurih, serta topping yang beragam menghasilkan hidangan dengan tekstur dan rasa yang seimbang.',
         highlight:
-          'Penggunaan daun kucai segar (bukan sekadar daun bawang biasa) memberikan aroma harum khas pada seporsi Mie Celor autentik.',
+          'Topping udang dan telur memberikan tambahan cita rasa serta memperkaya tampilan Mie Celor sebagai hidangan khas Palembang.'
       },
       {
-        heading: 'Akulturasi Budaya Kuliner di Tepi Musi',
+        heading: 'Akulturasi Budaya dalam Kuliner Palembang',
         content:
-          'Mie Celor mencerminkan sejarah panjang akulturasi budaya di Kota Palembang sebagai bandar pelabuhan internasional. Penggunaan mie kuning tebal, tauge, dan daun kucai berakar dari tradisi kuliner masyarakat Tionghoa Palembang, sementara kuah santan kental berbumbu rempah mencerminkan selera dapur Melayu Nusantara.',
+          'Mie Celor merupakan salah satu contoh kekayaan kuliner Palembang yang berkembang dalam lingkungan masyarakat dengan latar belakang budaya yang beragam.\n\nKehadiran mie sebagai bahan utama, penggunaan tauge, serta pemanfaatan daun kucai memperlihatkan pengaruh berbagai tradisi kuliner yang berkembang di kawasan perdagangan Palembang. Sementara itu, penggunaan santan dan rempah memperlihatkan karakter masakan Nusantara yang kuat.\n\nPerpaduan berbagai unsur tersebut menghasilkan hidangan dengan identitas rasa yang khas dan menjadi bagian dari kekayaan gastronomi masyarakat Palembang.',
         highlight:
-          'Harmoni dua tradisi kuliner ini menghasilkan hidangan unik yang hanya dapat ditemui di Sumatera Selatan.',
+          'Mie Celor memperlihatkan perkembangan kuliner Palembang yang terbentuk melalui interaksi berbagai tradisi makanan dan kebudayaan.'
       },
       {
         heading: 'Tradisi Sarapan Pagi Wong Kito',
         content:
-          'Sejak puluhan tahun silam, kedai-kedai Mie Celor legendaris di kawasan Pasar 16 Ilir, Sekanak, dan Jalan Merdeka Palembang selalu ramai dipadati warga sejak pukul 06.00 pagi.\n\nSeporsi Mie Celor hangat bersama secangkir kopi tubruk khas Sumatera Selatan menjadi energi pembuka hari bagi masyarakat Palembang.',
+          'Mie Celor telah dikenal sebagai salah satu pilihan sarapan masyarakat Palembang. Hidangan ini dapat ditemukan di berbagai kedai dan rumah makan yang menjual makanan khas daerah.\n\nSelain menjadi menu sarapan, Mie Celor juga semakin dikenal sebagai salah satu daya tarik wisata kuliner. Wisatawan yang berkunjung ke Palembang dapat menemukan hidangan ini sebagai bagian dari pengalaman mengenal makanan tradisional setempat.\n\nPerkembangan usaha kuliner dan promosi digital turut membantu memperkenalkan Mie Celor kepada masyarakat yang lebih luas. Dengan demikian, Mie Celor tidak hanya bertahan sebagai makanan sehari-hari, tetapi juga berkembang menjadi bagian dari identitas wisata kuliner Palembang.',
         highlight:
-          'Kandungan karbohidrat dari mie, protein dari telur dan udang, serta gurihnya santan menjadikan Mie Celor menu sarapan yang lengkap.',
-      },
+          'Mie Celor menjadi salah satu kuliner yang memperkenalkan kekayaan rasa dan budaya masyarakat Palembang kepada wisatawan.'
+      }
     ],
     glossary: [
       {
+        term: 'Mie Celor',
+        meaning: 'Hidangan mie tradisional khas Palembang yang disajikan bersama kuah santan kental berbumbu kaldu udang.'
+      },
+      {
         term: 'Celor',
-        meaning: 'Teknik memasak dengan mencelupkan mie atau sayuran sebentar ke dalam air mendidih menggunakan saringan.',
+        meaning: 'Teknik mencelupkan bahan makanan sebentar ke dalam air panas atau air mendidih sebelum disajikan.'
       },
       {
         term: 'Ebi',
-        meaning: 'Udang kecil kupas yang dikeringkan dan dihaluskan sebagai bumbu penambah rasa gurih pada kuah Mie Celor.',
+        meaning: 'Udang kecil yang dikeringkan dan digunakan sebagai bahan bumbu untuk memberikan rasa gurih.'
       },
       {
         term: 'Daun Kucai',
-        meaning: 'Sayuran berdaun pipih panjang beraroma lembut menyerupai bawang yang menjadi taburan wajib di atas Mie Celor.',
+        meaning: 'Sayuran berdaun panjang dengan aroma khas yang dapat digunakan sebagai pelengkap berbagai hidangan.'
       },
       {
-        term: 'Saringan Bambu',
-        meaning: 'Alat saring tradisional bertangkai panjang yang digunakan pedagang Mie Celor untuk mencelupkan mie ke air mendidih.',
-      },
+        term: 'Kaldu Udang',
+        meaning: 'Air hasil perebusan kepala atau kulit udang yang digunakan sebagai dasar kuah untuk menghasilkan rasa gurih.'
+      }
     ],
     funFact:
-      'Ukuran helai mie kuning yang dipakai pada Mie Celor Palembang jauh lebih tebal dibanding mie ayam biasa—diameternya hampir menyerupai mie udon Jepang sehingga mampu menahan kuah santan kental dengan sempurna!',
+      'Keunikan Mie Celor bukan hanya terdapat pada mie berukuran tebal, tetapi juga pada perpaduan kuah santan dan kaldu udang yang menjadi karakter utama hidangan ini.',
     miniQuiz: {
-      question: 'Bahan apakah yang digunakan untuk mengentalkan kuah santan kaldu udang pada Mie Celor?',
-      options: ['Larutan tepung terigu atau maizena', 'Kuning telur asin', 'Parutan kelapa sangrai'],
+      question: 'Apa bahan utama yang memberikan cita rasa gurih khas pada kuah Mie Celor?',
+      options: [
+        'Kaldu udang dan santan kelapa',
+        'Kaldu sapi dan kecap manis',
+        'Susu dan kaldu ayam'
+      ],
       answerIndex: 0,
-      explanation: 'Benar! Kuah santan kaldu udang pada Mie Celor diberi larutan tepung terigu atau maizena agar teksturnya kental dan lembut menyelimuti mie.',
+      explanation:
+        'Benar! Kuah Mie Celor umumnya menggunakan kaldu udang yang dipadukan dengan santan kelapa sehingga menghasilkan rasa gurih dan tekstur kental.'
     },
+    references: [
+      {
+        author: 'Chang, C. A., & Dewantara, Y. F.',
+        year: 2025,
+        title: 'Kajian Gastronomi Mie Celor sebagai Makanan Khas Palembang.',
+        publication: 'Pendas: Jurnal Ilmiah Pendidikan Dasar, 10(2).',
+        doi: 'https://doi.org/10.23969/jp.v10i2.29300'
+      },
+      {
+        author: 'Fadhilsyah, M., Siti Zahara, M., Hertati, L., Terttiaavini, Heryati, A., & Asmawati.',
+        year: 2021,
+        title: 'Penerapan Digital Marketing Produk Kemasan Mie Celor Poligon Promosi Online Program MBKM Mahasiswa Indo Global Mandiri.',
+        publication: 'Journal of Sustainable Community Service, 1(4), 164–175.',
+        doi: 'https://doi.org/10.55047/jscs.v1i4.415'
+      }
+    ]
   },
 
+  
   'kue-maksuba': {
     readTime: '12 Menit Baca',
     xp: 100,
     subtitle: 'Kue Lapis Mewah Tanpa Tepung Warisan Dapur Kesultanan',
     chapters: [
       {
-        heading: 'Kemewahan Bahan Tanpa Tepung Terigu',
+        heading: 'Kemewahan Bahan dalam Kue Tradisional Palembang',
         content:
-          'Kue Maksuba adalah kue basah tradisional paling bergengsi dari Kota Palembang yang diwariskan sejak masa Kesultanan Palembang Darussalam. Keunikan utama Kue Maksuba terletak pada komposisi bahannya yang sama sekali tidak menggunakan tepung terigu maupun pengembang buatan.\n\nSatu loyang Kue Maksuba ukuran standar (sekitar 20x20 cm) dibuat murni dari 20 hingga 28 butir telur bebek pilihan, gula pasir, mentega berkualitas tinggi, dan susu kental manis.',
+          'Kue Maksuba merupakan salah satu kue tradisional khas Palembang yang dikenal dengan teksturnya yang lembut, padat, dan bercita rasa manis legit. Kue ini memiliki kedudukan istimewa dalam tradisi kuliner masyarakat Palembang dan sering disajikan pada acara-acara penting.\n\nBahan yang umum digunakan dalam pembuatan Maksuba meliputi telur, gula pasir, mentega atau margarin, serta susu kental manis. Beberapa resep tradisional tidak menggunakan tepung terigu sehingga menghasilkan tekstur khas yang berbeda dari kue lapis pada umumnya.\n\nPenggunaan telur dalam jumlah banyak menjadi salah satu ciri pembuatan Maksuba. Komposisi bahan dapat berbeda berdasarkan resep keluarga dan pembuat kue.',
         highlight:
-          'Penggunaan telur bebek dalam jumlah besar menghasilkan tekstur kue yang sangat padat, lembut, lembap, serta berwarna kuning keemasan.',
+          'Kue Maksuba dikenal sebagai salah satu hidangan istimewa dalam tradisi kuliner Palembang yang diwariskan secara turun-temurun.'
       },
       {
-        heading: 'Kesabaran Memanggang Selapis Demi Selapis',
+        heading: 'Kesabaran Memanggang Selapis demi Selapis',
         content:
-          'Motif garis-garis cokelat keemasan pada potongan Kue Maksuba bukan berasal dari pewarna, melainkan hasil dari teknik memanggang bertahap. Adonan cair dituang tipis ke dalam loyang sekitar satu sendok sayur, lalu dipanggang dengan api atas hingga permukaannya kecokelatan.\n\nSetelah lapisan pertama matang, dituang lagi satu sendok adonan di atasnya dan dipanggang kembali. Proses ini diulang terus-menerus hingga belasan lapisan dan memakan waktu sekitar 3 hingga 4 jam untuk satu loyang.',
+          'Keunikan Kue Maksuba terlihat dari susunan lapisannya yang terbentuk melalui proses pemanggangan bertahap. Adonan dituangkan sedikit demi sedikit ke dalam loyang, kemudian dipanggang hingga lapisan tersebut matang dan permukaannya berwarna kecokelatan.\n\nSetelah satu lapisan matang, adonan berikutnya dituangkan di atasnya dan dipanggang kembali. Proses ini dilakukan secara berulang hingga seluruh adonan habis dan membentuk lapisan-lapisan yang rapat.\n\nTeknik tersebut membutuhkan ketelitian dan kesabaran karena setiap lapisan harus matang dengan baik sebelum lapisan berikutnya ditambahkan. Hasil akhirnya adalah kue dengan tampilan berlapis dan tekstur yang lembut.',
         highlight:
-          'Kualitas Kue Maksuba yang sempurna ditandai dengan lapisan yang rapat, basah berminyak oleh mentega, namun tidak gosong.',
+          'Lapisan Kue Maksuba terbentuk melalui proses pemanggangan berulang yang membutuhkan ketelitian dan waktu.'
       },
       {
-        heading: 'Serumpun Kue Klasik: Delapan Jam & Engkak Ketan',
+        heading: 'Serumpun Kue Klasik: Delapan Jam dan Engkak Ketan',
         content:
-          'Dalam khazanah kue tradisional Palembang, Kue Maksuba memiliki dua saudara serumpun yang juga menjadi primadona hari besar:\n\n1. Kue Delapan Jam: menggunakan komposisi bahan yang hampir sama dengan Maksuba, tetapi seluruh adonannya dituang sekaligus lalu dikukus selama delapan jam penuh tanpa henti hingga berubah warna menjadi cokelat karamel gelap.\n2. Kue Engkak Ketan: kue lapis basah tradisional yang memadukan santan kental, telur, gula, dan tepung ketan putih sehingga teksturnya lebih kenyal.',
+          'Selain Maksuba, Palembang memiliki sejumlah kue tradisional lain yang dikenal sebagai hidangan istimewa, seperti Kue Delapan Jam dan Engkak Ketan.\n\n1. Kue Delapan Jam: kue tradisional yang dikenal melalui proses pengukusan dalam waktu panjang. Bahan yang digunakan umumnya berupa telur, gula, mentega, dan susu.\n2. Kue Engkak Ketan: kue lapis tradisional yang menggunakan tepung ketan, santan, telur, dan gula sebagai bahan utamanya sehingga menghasilkan tekstur yang lebih kenyal.\n\nKetiga jenis kue tersebut memperlihatkan kekayaan tradisi pembuatan kue masyarakat Palembang. Masing-masing memiliki komposisi bahan, teknik pengolahan, dan karakteristik tekstur yang berbeda.',
         highlight:
-          'Ketiga kue klasik ini mencerminkan kesabaran dan ketelitian perempuan Palembang tempo dulu dalam mengolah hidangan istimewa.',
+          'Maksuba, Kue Delapan Jam, dan Engkak Ketan merupakan bagian dari kekayaan kue tradisional Palembang yang memiliki teknik pengolahan berbeda.'
       },
       {
-        heading: 'Makna Simbolis dalam Adat Pernikahan & Lebaran',
+        heading: 'Makna dalam Tradisi Pernikahan dan Hari Raya',
         content:
-          'Pada masa Kesultanan Palembang, Kue Maksuba termasuk makanan mewah yang hanya disajikan di lingkungan keraton untuk menjamu tamu kehormatan. Hingga hari ini, Maksuba wajib hadir di ruang tamu warga Palembang saat Hari Raya Idulfitri dan Iduladha.\n\nDalam tradisi pernikahan adat Palembang, Kue Maksuba juga menjadi bagian penting dari "antar-antaran" (seserahan) pihak pengantin pria kepada keluarga pengantin wanita sebagai doa agar kehidupan rumah tangga kelak terasa manis, erat berlapis kasih sayang, dan berkecukupan.',
+          'Dalam kehidupan masyarakat Palembang, Kue Maksuba sering dihadirkan dalam berbagai acara istimewa, seperti pernikahan, pertemuan keluarga, dan perayaan hari besar keagamaan.\n\nKue ini juga dikenal sebagai salah satu hantaran dalam tradisi pernikahan adat Palembang. Kehadirannya menjadi bentuk penghormatan sekaligus ungkapan perhatian keluarga kepada pihak yang menerima hantaran.\n\nPada saat Hari Raya Idulfitri, Maksuba sering disajikan kepada keluarga dan tamu yang berkunjung. Cita rasanya yang manis serta proses pembuatannya yang membutuhkan ketelitian menjadikan kue ini memiliki nilai tersendiri dalam tradisi jamuan masyarakat.',
         highlight:
-          'Menyuguhkan Kue Maksuba kepada tamu di Palembang merupakan bentuk penghormatan tertinggi dari tuan rumah.',
+          'Kue Maksuba bukan hanya makanan tradisional, tetapi juga memiliki nilai sosial dan budaya dalam berbagai acara penting masyarakat Palembang.'
       },
       {
-        heading: 'Tips Penyimpanan & Pelestarian Kuliner Warisan',
+        heading: 'Pelestarian Kuliner Warisan Palembang',
         content:
-          'Karena kaya akan telur dan mentega, Kue Maksuba justru terasa lebih nikmat dan legit keesokan harinya setelah mentega meresap sempurna ke seluruh lapisan kue. Jika disimpan di dalam lemari pendingin dalam wadah tertutup, Kue Maksuba dapat bertahan hingga lebih dari satu minggu.\n\nKini Kue Maksuba telah terdaftar sebagai Warisan Budaya Takbenda Indonesia dari Sumatera Selatan.',
+          'Seiring perkembangan zaman, Kue Maksuba tetap diproduksi oleh masyarakat dan pelaku usaha kuliner tradisional di Palembang. Kue ini juga mulai dipasarkan sebagai salah satu produk oleh-oleh khas daerah.\n\nPerkembangan teknologi digital memberikan kesempatan bagi para pembuat Maksuba untuk memperkenalkan produk mereka melalui media sosial, foto, dan video promosi. Upaya tersebut dapat membantu memperluas jangkauan pemasaran sekaligus memperkenalkan tradisi kuliner Palembang kepada generasi muda.\n\nPelestarian Maksuba juga dapat dilakukan melalui dokumentasi resep keluarga, pengenalan proses pembuatan, serta kegiatan edukasi kuliner tradisional kepada masyarakat.',
         highlight:
-          'Potongan kecil Kue Maksuba yang manis legit paling pas dinikmati bersama secangkir teh tawar hangat atau kopi pahit.',
-      },
+          'Pelestarian Kue Maksuba membutuhkan peran masyarakat, pembuat kue tradisional, dan generasi muda agar pengetahuan kuliner ini tetap diwariskan.'
+      }
     ],
     glossary: [
       {
         term: 'Kue Maksuba',
-        meaning: 'Kue lapis tradisional Palembang berbahan telur bebek, mentega, gula, dan susu tanpa tepung terigu yang dipanggang selapis demi selapis.',
+        meaning: 'Kue tradisional khas Palembang yang dibuat dari telur, gula, dan bahan tambahan seperti mentega serta susu, kemudian dipanggang secara bertahap hingga membentuk lapisan.'
       },
       {
         term: 'Kue Delapan Jam',
-        meaning: 'Kue khas Palembang berbahan serupa Maksuba yang dikukus selama 8 jam penuh hingga berwarna cokelat karamel dan bertekstur lembut.',
+        meaning: 'Kue tradisional Palembang yang dikenal dengan proses pengukusan dalam waktu panjang hingga menghasilkan tekstur lembut dan warna kecokelatan.'
       },
       {
         term: 'Kue Engkak Ketan',
-        meaning: 'Kue lapis tradisional Palembang berbahan tepung ketan dan santan dengan tekstur kenyal dan gurih.',
+        meaning: 'Kue lapis tradisional Palembang yang menggunakan tepung ketan, santan, telur, dan gula sehingga menghasilkan tekstur kenyal.'
       },
       {
         term: 'Antar-Antaran',
-        meaning: 'Tradisi membawa hantaran atau seserahan adat dari keluarga calon pengantin pria kepada keluarga calon pengantin wanita di Palembang.',
+        meaning: 'Tradisi membawa hantaran atau seserahan dari keluarga calon pengantin dalam rangkaian pernikahan adat.'
       },
+      {
+        term: 'Pemanggangan Berlapis',
+        meaning: 'Teknik memasak dengan menuangkan dan memanggang adonan secara bertahap hingga membentuk beberapa lapisan kue.'
+      }
     ],
     funFact:
-      'Satu loyang Kue Maksuba berukuran standar membutuhkan sekitar 25 hingga 28 butir telur bebek tanpa tambahan tepung terigu sama sekali! Karena itu, kue ini dijuluki sebagai salah satu kue tradisional paling mewah di Nusantara.',
+      'Kue Maksuba memiliki teknik pembuatan yang khas karena setiap lapisannya dipanggang secara bertahap. Proses tersebut membuat bagian dalam kue memiliki susunan lapisan yang terlihat jelas ketika dipotong.',
     miniQuiz: {
-      question: 'Apa perbedaan utama cara memasak Kue Maksuba dengan Kue Delapan Jam yang bahannya serupa?',
-      options: ['Kue Maksuba dipanggang selapis demi selapis, sedangkan Kue Delapan Jam dikukus sekaligus selama 8 jam', 'Kue Maksuba digoreng, sedangkan Kue Delapan Jam dibakar', 'Kue Maksuba memakai tepung ketan, sedangkan Kue Delapan Jam memakai beras'],
+      question: 'Apa teknik utama yang digunakan untuk menghasilkan lapisan-lapisan pada Kue Maksuba?',
+      options: [
+        'Memanggang adonan secara bertahap selapis demi selapis',
+        'Menggoreng adonan dalam minyak panas',
+        'Mengukus seluruh adonan sekaligus selama delapan jam'
+      ],
       answerIndex: 0,
-      explanation: 'Tepat! Kue Maksuba dipanggang tipis selapis demi selapis sehingga bermotif garis, sedangkan Kue Delapan Jam dikukus selama 8 jam penuh hingga cokelat karamel.',
+      explanation:
+        'Benar! Kue Maksuba dibuat dengan menuangkan adonan sedikit demi sedikit dan memanggang setiap lapisan secara bertahap hingga seluruh adonan matang.'
     },
-  },
+    references: [
+      {
+        author: 'Safaria, L.',
+        year: 2021,
+        title: 'Formulasi Kue Maksuba Stevia Rendah Kalori serta Uji Daya Terima.',
+        publication: 'Laporan Tugas Akhir, Program Studi D-III Gizi, Poltekkes Kemenkes Palembang.',
+        doi: null
+      },
+      {
+        author: 'Wargadalem, F. R., Wasino, & Yulifar, L.',
+        year: 2023,
+        title: 'Pempek Palembang: History, Food Making Tradition, and Ethnic Identity.',
+        publication: 'Journal of Ethnic Foods, 10, Article 45.',
+        doi: 'https://doi.org/10.1186/s42779-023-00209-z'
+      },
+      {
+        author: 'Natasya, N., Rini, R., & Ummasyroh, U.',
+        year: 2025,
+        title: 'Digital Promotion Strategy for Traditional Cuisine: Designing Maksuba Cake Videos as a Culinary Souvenir of Palembang City.',
+        publication: 'Jurnal Pariwisata Tourista, 5(2), 36–42.',
+        doi: 'https://doi.org/10.26905/jt.v5i2.16034'
+      }
+    ]
+  }
 };

@@ -1,6 +1,7 @@
 import { useNavigate, useSearchParams } from 'react-router-dom';
 import { Check, Play, Compass } from 'lucide-react';
 import BottomNav from '../components/BottomNav';
+import { materiData } from '../data/materiData';
 import avatarImg from '../assets/ava.png';
 import bgMateri from '../assets/bgmateri.png';
 import logoImg from '../assets/logo.png';
@@ -12,73 +13,128 @@ import tariMusikIcon from '../assets/tarimusik.png';
 import ceritaRakyatIcon from '../assets/ceritarakyat.png';
 import senjataKhasIcon from '../assets/senjata.png';
 
+const BASE_MATERI_NODES = [
+  {
+    id: 'rumah-adat',
+    dataKey: 'rumah-adat',
+    title: 'Rumah Adat',
+    icon: rumahAdatIcon,
+    gradient: 'from-[#FDE047] via-[#F59E0B] to-[#D97706]',
+    position: 'left-[3%] top-[2%]',
+    size: 'w-[94px] h-[94px]',
+    badgeStyle: 'bg-white text-[#291509] border-amber-200',
+  },
+  {
+    id: 'pakaian',
+    dataKey: 'pakaian-adat', // sesuaikan jika di materiData key-nya 'pakaian'
+    title: 'Pakaian Adat',
+    icon: pakaianAdatIcon,
+    gradient: 'from-[#FDA4AF] via-[#F43F5E] to-[#BE123C]',
+    position: 'right-[3%] top-[0%]',
+    size: 'w-[94px] h-[94px]',
+    defaultBadge: 'Baru',
+    badgePosition: 'top',
+    badgeStyle: 'bg-white text-[#291509] border-amber-200',
+  },
+  {
+    id: 'kuliner',
+    dataKey: 'kuliner',
+    title: 'Makanan Khas',
+    icon: makananKhasIcon,
+    gradient: 'from-[#FCA5A5] via-[#EF4444] to-[#B91C1C]',
+    position: 'left-1/2 -translate-x-1/2 top-[26%]',
+    size: 'w-[110px] h-[110px]',
+    defaultBadge: 'Favorit!',
+    badgePosition: 'bottom',
+    badgeStyle: 'bg-white text-[#291509] border-rose-200',
+  },
+  {
+    id: 'musik',
+    dataKey: 'tari-musik', // sesuaikan jika di materiData key-nya 'musik'
+    title: 'Tari & Musik',
+    icon: tariMusikIcon,
+    gradient: 'from-[#E9D5FF] via-[#A855F7] to-[#7E22CE]',
+    position: 'right-[2%] top-[47%]',
+    size: 'w-[92px] h-[92px]',
+    badgeStyle: 'bg-white text-[#291509] border-purple-200',
+  },
+  {
+    id: 'cerita-rakyat',
+    dataKey: 'cerita-rakyat',
+    title: 'Cerita Rakyat',
+    icon: ceritaRakyatIcon,
+    gradient: 'from-[#DDD6FE] via-[#8B5CF6] to-[#5B21B6]',
+    position: 'left-[2%] top-[56%]',
+    size: 'w-[92px] h-[92px]',
+    defaultBadge: '3 Bab',
+    badgePosition: 'top',
+    badgeStyle: 'bg-[#FDE047] text-[#3B1908] border-amber-400',
+  },
+  {
+    id: 'senjata',
+    dataKey: 'senjata',
+    title: 'Senjata Khas',
+    icon: senjataKhasIcon,
+    gradient: 'from-[#6EE7B7] via-[#10B981] to-[#047857]',
+    position: 'left-[46%] -translate-x-1/2 top-[73%]',
+    size: 'w-[94px] h-[94px]',
+    badgeStyle: 'bg-white text-[#291509] border-emerald-200',
+  },
+];
+
 export default function Materi() {
   const navigate = useNavigate();
   const [searchParams] = useSearchParams();
   const selectedKategori = searchParams.get('kategori');
 
-  const materiNodes = [
-    {
-      id: 'rumah-adat',
-      title: 'Rumah Adat',
-      icon: rumahAdatIcon,
-      gradient: 'from-[#FDE047] via-[#F59E0B] to-[#D97706]',
-      position: 'left-[3%] top-[2%]',
-      size: 'w-[94px] h-[94px]',
-      statusType: 'done',
-    },
-    {
-      id: 'pakaian',
-      title: 'Pakaian Adat',
-      icon: pakaianAdatIcon,
-      gradient: 'from-[#FDA4AF] via-[#F43F5E] to-[#BE123C]',
-      position: 'right-[3%] top-[0%]',
-      size: 'w-[94px] h-[94px]',
-      statusType: 'pill-top',
-      statusText: 'Baru',
-      statusStyle: 'bg-white text-[#291509] border-amber-200',
-    },
-    {
-      id: 'kuliner',
-      title: 'Makanan Khas',
-      icon: makananKhasIcon,
-      gradient: 'from-[#FCA5A5] via-[#EF4444] to-[#B91C1C]',
-      position: 'left-1/2 -translate-x-1/2 top-[26%]',
-      size: 'w-[110px] h-[110px]',
-      statusType: 'pill-bottom',
-      statusText: 'Favorit!',
-      statusStyle: 'bg-white text-[#291509] border-rose-200',
-    },
-    {
-      id: 'musik',
-      title: 'Tari & Musik',
-      icon: tariMusikIcon,
-      gradient: 'from-[#E9D5FF] via-[#A855F7] to-[#7E22CE]',
-      position: 'right-[2%] top-[47%]',
-      size: 'w-[92px] h-[92px]',
-      statusType: 'done',
-    },
-    {
-      id: 'cerita-rakyat',
-      title: 'Cerita Rakyat',
-      icon: ceritaRakyatIcon,
-      gradient: 'from-[#DDD6FE] via-[#8B5CF6] to-[#5B21B6]',
-      position: 'left-[2%] top-[56%]',
-      size: 'w-[92px] h-[92px]',
-      statusType: 'pill-top',
-      statusText: '3 Bab',
-      statusStyle: 'bg-[#FDE047] text-[#3B1908] border-amber-400',
-    },
-    {
-      id: 'senjata',
-      title: 'Senjata Khas',
-      icon: senjataKhasIcon,
-      gradient: 'from-[#6EE7B7] via-[#10B981] to-[#047857]',
-      position: 'left-[46%] -translate-x-1/2 top-[73%]',
-      size: 'w-[94px] h-[94px]',
-      statusType: 'done',
-    },
-  ];
+  const completedIds = JSON.parse(
+    localStorage.getItem('ceritokito_completed') || '[]'
+  );
+
+  // Hitung status penyelesaian tiap node berdasarkan modul di materiData
+  const materiNodes = BASE_MATERI_NODES.map((node) => {
+    const category = materiData[node.dataKey] || materiData[node.id];
+    const moduleIds = category?.modules?.map((m) => m.id) || [];
+
+    const completedInTheme = moduleIds.filter((id) =>
+      completedIds.includes(id)
+    ).length;
+
+    const isCompletedAll =
+      moduleIds.length > 0 && completedInTheme === moduleIds.length;
+
+    let statusType = 'none';
+    let statusText = '';
+    let statusPosition = node.badgePosition || 'top';
+
+    if (isCompletedAll) {
+      statusType = 'done';
+    } else if (completedInTheme > 0) {
+      statusType = 'pill-top';
+      statusText = `${completedInTheme}/${moduleIds.length}`;
+      statusPosition = 'top';
+    } else if (node.defaultBadge) {
+      statusType = node.badgePosition === 'bottom' ? 'pill-bottom' : 'pill-top';
+      statusText = node.defaultBadge;
+    }
+
+    return {
+      ...node,
+      completedInTheme,
+      totalModules: moduleIds.length,
+      isCompletedAll,
+      statusType,
+      statusText,
+      statusPosition,
+    };
+  });
+
+  // Hitung progres keseluruhan tema yang sudah tuntas semua modulnya
+  const completedThemesCount = materiNodes.filter((n) => n.isCompletedAll).length;
+  const totalThemesCount = materiNodes.length;
+  const overallPercent = totalThemesCount
+    ? Math.round((completedThemesCount / totalThemesCount) * 100)
+    : 0;
 
   return (
     <div className="relative min-h-screen w-full max-w-[430px] mx-auto flex flex-col justify-between overflow-x-hidden shadow-2xl bg-gradient-to-b from-[#3B2667] via-[#7B5294] to-[#D99B78]">
@@ -172,10 +228,13 @@ export default function Materi() {
 
               <div className="mt-1.5 flex items-center gap-2">
                 <div className="flex-1 h-2.5 bg-[#2E1065] rounded-full overflow-hidden border border-purple-300/30 p-0.5">
-                  <div className="h-full w-1/2 rounded-full bg-gradient-to-r from-[#34D399] to-[#10B981]" />
+                  <div
+                    className="h-full rounded-full bg-gradient-to-r from-[#34D399] to-[#10B981] transition-all duration-300"
+                    style={{ width: `${overallPercent}%` }}
+                  />
                 </div>
                 <span className="text-[10.5px] font-extrabold text-purple-100 whitespace-nowrap">
-                  3 / 6 Selesai
+                  {completedThemesCount} / {totalThemesCount} Selesai
                 </span>
               </div>
             </div>
@@ -271,7 +330,7 @@ export default function Materi() {
 
                   {node.statusType === 'pill-top' && (
                     <span
-                      className={`absolute -top-1.5 -right-2 px-2.5 py-0.5 rounded-full text-[10px] font-black border shadow ${node.statusStyle}`}
+                      className={`absolute -top-1.5 -right-2 px-2.5 py-0.5 rounded-full text-[10px] font-black border shadow ${node.badgeStyle}`}
                     >
                       {node.statusText}
                     </span>
@@ -279,7 +338,7 @@ export default function Materi() {
 
                   {node.statusType === 'pill-bottom' && (
                     <span
-                      className={`absolute -bottom-2.5 px-3 py-0.5 rounded-full text-[10px] font-black border shadow-md ${node.statusStyle}`}
+                      className={`absolute -bottom-2.5 px-3 py-0.5 rounded-full text-[10px] font-black border shadow-md ${node.badgeStyle}`}
                     >
                       {node.statusText}
                     </span>

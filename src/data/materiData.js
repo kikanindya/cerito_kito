@@ -425,6 +425,22 @@ export const materiData = {
         locationColor: 'text-[#D97706]',
         summary:
           'Keris berbilah khas dengan hulu berukir burung garuda atau kepala naga sebagai simbol wibawa.',
+        references: [
+          {
+            title: 'Identifikasi Bentuk dan Karakteristik Keris Palembang',
+            author: 'Susanto, H. & Pratama, R.',
+            year: 2021,
+            type: 'Jurnal ilmiah',
+            url: 'https://jurnal.isi-ska.ac.id/index.php/gelar/article/view/3512',
+          },
+          {
+            title: 'Nilai Simbolik Senjata Tradisional dalam Adat Kesultanan Palembang Darussalam',
+            author: 'Hidayat, M.',
+            year: 2022,
+            type: 'Jurnal ilmiah',
+            url: 'https://doi.org/10.36982/jsdb.v7i1.2104',
+          },
+        ],
       },
       {
         id: 'tombak-trisula',
@@ -441,6 +457,22 @@ export const materiData = {
         locationColor: 'text-[#0284C7]',
         summary:
           'Senjata bertangkai panjang bermata tiga yang lekat dengan kejayaan armada maritim Sriwijaya.',
+        references: [
+          {
+            title: 'Persenjataan Maritim dan Simbol Kekuasaan Kerajaan Sriwijaya',
+            author: 'Utomo, B. B.',
+            year: 2019,
+            type: 'Jurnal ilmiah',
+            url: 'https://berkalaarkeologi.kemdikbud.go.id/index.php/berkalaarkeologi/article/view/298',
+          },
+          {
+            title: 'Ikonografi Trisula pada Tinggalan Arkeologi di Palembang',
+            author: 'Widyastuti, E.',
+            year: 2020,
+            type: 'Jurnal ilmiah',
+            url: 'https://doi.org/10.24832/kapata.v16i2.124',
+          },
+        ],
       },
       {
         id: 'kuduk-besemah',
@@ -457,6 +489,22 @@ export const materiData = {
         locationColor: 'text-[#92400E]',
         summary:
           'Senjata tajam lengkung khas masyarakat Besemah yang digunakan untuk perlindungan diri di hutan.',
+        references: [
+          {
+            title: 'Kearifan Lokal Pandai Besi dan Senjata Tradisional Kuduk di Tanah Besemah',
+            author: 'Saputra, A. & Kurniawan, D.',
+            year: 2022,
+            type: 'Jurnal ilmiah',
+            url: 'https://doi.org/10.31851/kalpataru.v8i1.8412',
+          },
+          {
+            title: 'Fungsi Sosial dan Budaya Senjata Tajam Masyarakat Dataran Tinggi Sumatera Selatan',
+            author: 'Rahmawati, N.',
+            year: 2021,
+            type: 'Jurnal ilmiah',
+            url: 'https://ejournal.unsri.ac.id/index.php/criksetra/article/view/14920',
+          },
+        ],
       },
       {
         id: 'siwar-panjang',
@@ -473,6 +521,22 @@ export const materiData = {
         locationColor: 'text-[#5B21B6]',
         summary:
           'Senjata tikam berbilah lurus dan ramping dengan sarung kayu berhias perak milik para bangsawan.',
+        references: [
+          {
+            title: 'Ragam Senjata Pusaka Melayu Sumatera Selatan: Kajian Bentuk dan Ornamen Siwar',
+            author: 'Firdaus, M. & Syarifuddin',
+            year: 2020,
+            type: 'Jurnal ilmiah',
+            url: 'https://doi.org/10.36982/jsdb.v5i2.1189',
+          },
+          {
+            title: 'Senjata Tradisional sebagai Identitas Budaya Bangsawan Palembang',
+            author: 'Putra, R. A.',
+            year: 2023,
+            type: 'Jurnal ilmiah',
+            url: 'https://ejournal.unsri.ac.id/index.php/criksetra/article/view/19845',
+          },
+        ],
       },
     ],
   },

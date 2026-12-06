@@ -7,6 +7,9 @@ import {
   ChevronLeft,
   ChevronRight,
   Check,
+  BookMarked,
+  ExternalLink,
+  Info,
 } from 'lucide-react';
 
 import BottomNav from '../components/BottomNav';
@@ -27,6 +30,9 @@ export default function BacaMateri() {
     glossary,
     funFact,
     miniQuiz,
+    references = [],
+    contentNote,
+    verificationNote,
   } = data;
 
   const [activeChapter, setActiveChapter] = useState(0);
@@ -209,6 +215,7 @@ export default function BacaMateri() {
               </span>
             ) : (
               <span className="bg-white/90 text-[#D97706] border border-[#F1CE74] text-[10px] font-extrabold px-2.5 py-1 rounded-full">
+                Belum Selesai
               </span>
             )}
           </div>
@@ -220,6 +227,19 @@ export default function BacaMateri() {
           <p className="mt-1.5 text-[12.5px] font-semibold text-[#6B4226] leading-relaxed">
             {data.subtitle}
           </p>
+
+          {contentNote && (
+            <div className="mt-3 rounded-xl bg-white/80 border border-[#E8CFA0] px-3 py-2 flex items-start gap-2">
+              <Info
+                size={14}
+                className="text-[#B45309] shrink-0 mt-0.5"
+                strokeWidth={2.5}
+              />
+              <p className="text-[11px] font-medium text-[#5C4028] leading-relaxed">
+                {contentNote}
+              </p>
+            </div>
+          )}
 
           {/* Bar Progres Baca */}
           <div className="mt-3.5 rounded-2xl bg-white/85 border border-[#F3DFA4] px-3.5 py-2.5">
@@ -378,6 +398,68 @@ export default function BacaMateri() {
           </p>
         </section>
 
+        {/* REFERENSI / DAFTAR PUSTAKA */}
+        {references.length > 0 && (
+          <section className="mt-4 rounded-[22px] bg-[#FFFDF9] border-[1.5px] border-[#F2DCB3] shadow-[0_4px_14px_rgba(90,55,15,0.06)] p-4">
+            <div className="flex items-center justify-between gap-2">
+              <h3 className="font-game text-base font-bold text-[#4A2008] flex items-center gap-1.5">
+                <BookMarked
+                  size={16}
+                  strokeWidth={2.6}
+                  className="text-[#B45309]"
+                />
+                <span>Referensi</span>
+              </h3>
+              <span className="text-[10.5px] font-extrabold text-[#78350F] bg-[#FEF3C7] px-2.5 py-0.5 rounded-full">
+                {references.length} Sumber
+              </span>
+            </div>
+
+            <div className="mt-3 flex flex-col gap-2.5">
+              {references.map((ref, idx) => (
+                <div
+                  key={`${ref.title}-${idx}`}
+                  className="rounded-2xl bg-[#FAF4E8] border border-[#EAD4A5] p-3"
+                >
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="text-[10px] font-black uppercase tracking-wider text-[#B45309]">
+                      {ref.type || 'Referensi'} • {ref.year}
+                    </span>
+                  </div>
+
+                  <p className="mt-1 text-xs font-extrabold text-[#291509] leading-snug">
+                    {ref.title}
+                  </p>
+
+                  {ref.author && (
+                    <p className="mt-1 text-[11px] font-semibold text-[#5C4028]">
+                      Penulis: {ref.author}
+                    </p>
+                  )}
+
+                  {ref.url && (
+                    <a
+                      href={ref.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-2 inline-flex items-center gap-1 text-[11px] font-extrabold text-[#B45309] hover:text-[#78350F] underline underline-offset-2"
+                    >
+                      <span>Buka tautan sumber</span>
+                      <ExternalLink size={12} strokeWidth={2.6} />
+                    </a>
+                  )}
+                </div>
+              ))}
+            </div>
+
+            {verificationNote && (
+              <p className="mt-3 text-[11px] font-medium text-[#785338] bg-[#FEF9EC] border border-[#F3DFA4] rounded-xl px-3 py-2 leading-relaxed">
+                {verificationNote}
+              </p>
+            )}
+          </section>
+        )}
+
         {/* CEK PEMAHAMAN INTERAKTIF */}
         <section className="mt-4 rounded-[24px] bg-[#FFFDF9] border-2 border-[#3B1908] shadow-[0_4px_0_#3B1908] p-4">
           <div className="flex items-center justify-between gap-2">
@@ -461,9 +543,7 @@ export default function BacaMateri() {
               }`}
             >
               {isAnswerCorrect ? (
-                <p>
-                  {miniQuiz.explanation} 
-                </p>
+                <p>{miniQuiz.explanation}</p>
               ) : (
                 <div className="flex items-center justify-between gap-2">
                   <span>Belum tepat, coba pilih opsi lainnya ya.</span>
